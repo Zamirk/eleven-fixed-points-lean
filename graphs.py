@@ -130,8 +130,30 @@ class Figure:
         (FIG / (name + ".svg")).write_text("\n".join(self.items + ["</svg>", ""]), encoding="utf-8")
 
 
+def guarantee(n):
+    """Lower bound for |Fix(H^n)|, checked against closed walks."""
+    assert n >= 1
+    a, b = 11, 133
+    for _ in range(1, n):
+        a, b = b, 11 * b + 6 * a
+    return a
+
+
+def check_counts():
+    # State 0 is the extra interval. Only six branches reach that far.
+    wide = {1, 2, 5, 6, 9, 10}
+    states = range(12)
+    walks = [[int(i == j) for j in states] for i in states]
+    for n in range(1, 13):
+        walks = [[sum(walks[k][j] for k in states if k or i in wide)
+                  for j in states] for i in states]
+        assert sum(walks[i][i] for i in states) == guarantee(n)
+        assert guarantee(n) >= 11 ** n
+
+
 def growth():
-    fig = Figure(480, "If H has eleven fixed points", "The lower bound grows by a factor of eleven with each iteration. The vertical scale is logarithmic.")
+    check_counts()
+    fig = Figure(480, "If H has eleven fixed points", "Lower bounds for the number of fixed points of each iterate. The vertical scale is logarithmic.")
     ax = lambda j: 145 + 171 * j
     ay = lambda v: round(406 - 46 * log10(v), 2)
     for k in range(7):
@@ -139,12 +161,13 @@ def growth():
         fig.line(125, y, 1082, y)
         fig.text(114, y + 6, f"{10 ** k:,}", 17, SLATE, align="end")
     for j in range(6):
-        x, y = ax(j), ay(11 ** (j + 1))
+        x, y = ax(j), ay(guarantee(j + 1))
         if j:
-            fig.line(ax(j - 1), ay(11 ** j), x, y, TEAL, 4)
+            fig.line(ax(j - 1), ay(guarantee(j)), x, y, TEAL, 4)
         fig.dot(x, y, 9, "#ffffff")
         fig.dot(x, y, 6, TEAL)
-        fig.text(x, y - 17, f"{11 ** (j + 1):,}", 21, TEAL, 700, "middle")
+        fig.rect(x - 58, y - 37, 116, 22, "#ffffff")
+        fig.text(x, y - 17, f"{guarantee(j + 1):,}", 21, TEAL, 700, "middle")
         fig.text(x, 432, j + 1, 19, SLATE, align="middle")
     fig.text(565, 465, "Number of iterations of H", 18, INK, 700, "middle")
     fig.save("growth")

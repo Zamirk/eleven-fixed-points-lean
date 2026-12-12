@@ -177,7 +177,7 @@ theorem pull {p : ℝ → ℝ} (parts : Branches h A B a b m) (lt : A < B)
 
 end Branches
 
-private theorem trim {p : ℝ → ℝ} {a b A B : ℝ} (cp : ContinuousOn p (Icc a b))
+theorem trimCrossing {p : ℝ → ℝ} {a b A B : ℝ} (cp : ContinuousOn p (Icc a b))
     (ab : a < b) (AB : A < B) (cr : Crosses p A B a b) :
     ∃ i j : ℝ, a ≤ i ∧ i < j ∧ j ≤ b ∧
       ((p i = A ∧ p j = B) ∨ (p i = B ∧ p j = A)) := by
@@ -206,7 +206,7 @@ theorem grow {h : ℝ → ℝ} (ch : ContinuousOn h J) (mh : MapsTo h J J)
     rw [pow_zero]
     exact base (cp.mono sub) al lr rb cr
   | succ n ih =>
-    obtain ⟨i,j,li,ij,jr,ep⟩ := trim (cp.mono sub) lr parts.lt cr
+    obtain ⟨i,j,li,ij,jr,ep⟩ := trimCrossing (cp.mono sub) lr parts.lt cr
     have piece (x y : ℝ) (xy : x < y) (t : Icc x y ⊆ J) (ax : A ≤ x) (yb : y ≤ B)
         (hit : Crosses (h ∘ p) A B x y) :
         Counts (fun z => h^[n] ((h ∘ p) z) = z) A B x y (m^n) :=

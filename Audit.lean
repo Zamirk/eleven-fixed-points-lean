@@ -29,3 +29,8 @@ import MainResult
 #print axioms ElevenCrossing.square_bound
 #print axioms ElevenCrossing.exterior_cycle
 #print axioms ElevenCrossing.endpoint_bound
+#print axioms ElevenCrossing.TwoTargets.count
+#print axioms ElevenCrossing.guarantee_recurrence
+#print axioms ElevenCrossing.guarantee_lower
+#print axioms ElevenCrossing.strengthened_bound
+#print axioms ElevenCrossing.cube_bound

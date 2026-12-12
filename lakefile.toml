@@ -76,6 +76,14 @@ name = "Subdivision"
 srcDir = "Proofs"
 
 [[lean_lib]]
+name = "Additional"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "TwoTargets"
+srcDir = "Proofs"
+
+[[lean_lib]]
 name = "ElevenFold"
 srcDir = "Proofs"
 

@@ -62,7 +62,7 @@ theorem finite_iterate_rigidity (card : (fixComp f g).ncard = 11)
     {n : ℕ} (hn : 2 ≤ n) (finite : {t | t ∈ J ∧ (f ∘ g)^[n] t = t}.Finite) :
     Horseshoe (f ∘ g) 11 ∧ ∃ x w, Config f g x ∧ Realizes f g x w ∧ w ∈ thirdClass := by
   obtain ⟨x, w, c, _, r, _, _, con, _⟩ := eleven_classification cf cg mf mg comm nc card
-  rcases con with ⟨hw,hs⟩ | inf
+  rcases con with ⟨hw,hs,_⟩ | ⟨_,inf⟩
   · exact ⟨hs,x,w,c,r,hw⟩
   · exact (inf n hn (finite.subset fun _ ht => ⟨ht.1,ht.2.1⟩)).elim
 
@@ -70,7 +70,7 @@ theorem finite_iterate_rigidity (card : (fixComp f g).ncard = 11)
 theorem period_alternative (card : (fixComp f g).ncard = 11) :
     Horseshoe (f ∘ g) 11 ∨ Abundant (f ∘ g) := by
   obtain ⟨_, _, _, _, _, _, _, con, _⟩ := eleven_classification cf cg mf mg comm nc card
-  exact con.imp_left And.right
+  exact con.imp (fun e => e.2.1) And.right
 
 /-- If H has exactly eleven fixed points, H^n has at least 11^n for
 every positive n. No finiteness hypothesis on later iterates is needed. -/
@@ -91,10 +91,32 @@ theorem iterate_bound (card : (fixComp f g).ncard = 11) (n : ℕ) (hn : 0 < n) :
   have ht' := sub (show t ∈ (S : Set ℝ) from ht)
   exact ⟨ht'.1, ht'.2.1⟩
 
+/-- The extra crossing sharpens the count to a two-term recurrence.
+The base values are 11 and 133. The result also holds for infinite later fixed sets. -/
+theorem strengthened_bound (card : (fixComp f g).ncard = 11) (n : ℕ) (hn : 0 < n) :
+    ∃ S : Finset ℝ, S.card = guarantee n ∧
+      ∀ t ∈ S, t ∈ J ∧ (f ∘ g)^[n] t = t := by
+  obtain ⟨_, _, _, _, _, _, _, con, _⟩ := eleven_classification cf cg mf mg comm nc card
+  rcases con with ⟨_, _, count⟩ | ⟨_, inf⟩
+  · exact count n
+  by_cases he : n = 1
+  · subst n
+    exact iterate_bound cf cg mf mg comm nc card 1 (by decide)
+  obtain ⟨S,sub,sz⟩ := (inf n (by omega)).exists_subset_card_eq (guarantee n)
+  refine ⟨S,sz,?_⟩
+  intro t ht
+  have ht' := sub (show t ∈ (S : Set ℝ) from ht)
+  exact ⟨ht'.1, ht'.2.1⟩
+
 /-- An explicit finite witness set for the square of the composition. -/
 theorem square_bound (card : (fixComp f g).ncard = 11) :
-    ∃ S : Finset ℝ, S.card = 121 ∧ ∀ t ∈ S, t ∈ J ∧ f (g (f (g t))) = t :=
-  iterate_bound cf cg mf mg comm nc card 2 (by decide)
+    ∃ S : Finset ℝ, S.card = 133 ∧ ∀ t ∈ S, t ∈ J ∧ f (g (f (g t))) = t :=
+  strengthened_bound cf cg mf mg comm nc card 2 (by decide)
+
+/-- An explicit finite witness set for the third iterate. -/
+theorem cube_bound (card : (fixComp f g).ncard = 11) :
+    ∃ S : Finset ℝ, S.card = 1529 ∧ ∀ t ∈ S, t ∈ J ∧ (f ∘ g)^[3] t = t :=
+  strengthened_bound cf cg mf mg comm nc card 3 (by decide)
 
 /-- The composition must interchange two points straddling its entire fixed set.
 The points in the two-cycle may be endpoints of the unit interval. -/

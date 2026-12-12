@@ -40,9 +40,10 @@ def thirdClass : List (List ℕ) :=
    [11, 10, 7, 6, 3, 2, 1, 4, 5, 8, 9]]
 
 /-- Cases one and two force infinitely many points of every least period above one. Case three
-forces an eleven-branch covering. This is an inclusive disjunction. -/
+forces eleven covering intervals and the stronger two-target count. -/
 def Constraint (f g : ℝ → ℝ) (w : List ℕ) : Prop :=
-  (w ∈ thirdClass ∧ Horseshoe (f ∘ g) 11) ∨ Abundant (f ∘ g)
+  (w ∈ thirdClass ∧ Horseshoe (f ∘ g) 11 ∧ Growth (f ∘ g)) ∨
+    (w ∉ thirdClass ∧ Abundant (f ∘ g))
 
 set_option maxHeartbeats 3000000
 set_option maxRecDepth 8000
@@ -210,7 +211,7 @@ private theorem check_3478BA96521 : Check [3, 4, 7, 8, 11, 10, 9, 6, 5, 2, 1] :=
     (r 10 (by decide) (by decide)).1 (r 10 (by decide) (by decide)).2
     (r 11 (by decide) (by decide)).1 (r 11 (by decide) (by decide)).2
   refine ⟨by decide, d.1, ?_⟩
-  exact Or.inl ⟨by decide, d.2⟩
+  exact Or.inl ⟨by decide, d.2.1, d.2.2⟩
 
 private theorem check_34987AB6521 : Check [3, 4, 9, 8, 7, 10, 11, 6, 5, 2, 1] := by
   intro f g x c _thin r
@@ -355,7 +356,7 @@ private theorem check_7658943AB21 : Check [7, 6, 5, 8, 9, 4, 3, 10, 11, 2, 1] :=
     (mirrorStep (i := 10) (j := 2) (by decide) (by decide) (by decide) (by decide) (r 2 (by decide) (by decide)).2) (mirrorStep (i := 10) (j := 6) (by decide) (by decide) (by decide) (by decide) (r 2 (by decide) (by decide)).1)
     (mirrorStep (i := 11) (j := 1) (by decide) (by decide) (by decide) (by decide) (r 1 (by decide) (by decide)).2) (mirrorStep (i := 11) (j := 5) (by decide) (by decide) (by decide) (by decide) (r 1 (by decide) (by decide)).1)
   refine ⟨by decide, (d.1.unreflect c.swap).swap c.swap, ?_⟩
-  exact Or.inl ⟨by decide, d.2.unreflect.swap c.swap⟩
+  exact Or.inl ⟨by decide, d.2.1.unreflect.swap c.swap, d.2.2.unreflect.swap c.swap⟩
 
 private theorem check_5678943AB21 : Check [5, 6, 7, 8, 9, 4, 3, 10, 11, 2, 1] := by
   intro f g x c _thin r
@@ -470,7 +471,7 @@ private theorem check_7658BA94123 : Check [7, 6, 5, 8, 11, 10, 9, 4, 1, 2, 3] :=
   refine ⟨by decide, d.1, ?_⟩
   obtain ⟨u,v,hv,z⟩ := d.2
   have inf := z.abundant c hv
-  exact Or.inr (inf.swap c.swap)
+  exact Or.inr ⟨by decide, inf.swap c.swap⟩
 
 private theorem check_5678BA94123 : Check [5, 6, 7, 8, 11, 10, 9, 4, 1, 2, 3] := by
   intro f g x c thin r
@@ -553,7 +554,7 @@ private theorem check_56789AB4123 : Check [5, 6, 7, 8, 9, 10, 11, 4, 1, 2, 3] :=
   refine ⟨by decide, d.1, ?_⟩
   obtain ⟨u,v,hv,z⟩ := d.2
   have inf := z.abundant c hv
-  exact Or.inr (inf.swap c.swap)
+  exact Or.inr ⟨by decide, inf.swap c.swap⟩
 
 private theorem check_BA127896543 : Check [11, 10, 1, 2, 7, 8, 9, 6, 5, 4, 3] := by
   intro f g x c _thin r
@@ -732,7 +733,7 @@ private theorem check_9AB83214765 : Check [9, 10, 11, 8, 3, 2, 1, 4, 7, 6, 5] :=
   refine ⟨by decide, d.1.swap c.swap, ?_⟩
   obtain ⟨u,v,hv,z⟩ := d.2
   have inf := z.abundant c.swap hv
-  exact Or.inr inf
+  exact Or.inr ⟨by decide, inf⟩
 
 private theorem check_BA981234765 : Check [11, 10, 9, 8, 1, 2, 3, 4, 7, 6, 5] := by
   intro f g x c thin r
@@ -781,7 +782,7 @@ private theorem check_BA129834765 : Check [11, 10, 1, 2, 9, 8, 3, 4, 7, 6, 5] :=
     (r 10 (by decide) (by decide)).2 (r 10 (by decide) (by decide)).1
     (r 11 (by decide) (by decide)).2 (r 11 (by decide) (by decide)).1
   refine ⟨by decide, d.1.swap c.swap, ?_⟩
-  exact Or.inl ⟨by decide, d.2.swap c.swap⟩
+  exact Or.inl ⟨by decide, d.2.1.swap c.swap, d.2.2.swap c.swap⟩
 
 private theorem check_BA983452167 : Check [11, 10, 9, 8, 3, 4, 5, 2, 1, 6, 7] := by
   intro f g x c _thin r
@@ -960,7 +961,7 @@ private theorem check_9AB81234567 : Check [9, 10, 11, 8, 1, 2, 3, 4, 5, 6, 7] :=
   refine ⟨by decide, d.1.swap c.swap, ?_⟩
   obtain ⟨u,v,hv,z⟩ := d.2
   have inf := z.abundant c.swap hv
-  exact Or.inr inf
+  exact Or.inr ⟨by decide, inf⟩
 
 private theorem check_BA129834567 : Check [11, 10, 1, 2, 9, 8, 3, 4, 5, 6, 7] := by
   intro f g x c _thin r
@@ -1089,7 +1090,7 @@ private theorem check_BA763214589 : Check [11, 10, 7, 6, 3, 2, 1, 4, 5, 8, 9] :=
     (mirrorStep (i := 10) (j := 2) (by decide) (by decide) (by decide) (by decide) (r 2 (by decide) (by decide)).1) (mirrorStep (i := 10) (j := 6) (by decide) (by decide) (by decide) (by decide) (r 2 (by decide) (by decide)).2)
     (mirrorStep (i := 11) (j := 1) (by decide) (by decide) (by decide) (by decide) (r 1 (by decide) (by decide)).1) (mirrorStep (i := 11) (j := 5) (by decide) (by decide) (by decide) (by decide) (r 1 (by decide) (by decide)).2)
   refine ⟨by decide, (d.1.unreflect c), ?_⟩
-  exact Or.inl ⟨by decide, d.2.unreflect⟩
+  exact Or.inl ⟨by decide, d.2.1.unreflect, d.2.2.unreflect⟩
 
 private theorem check_BA761234589 : Check [11, 10, 7, 6, 1, 2, 3, 4, 5, 8, 9] := by
   intro f g x c _thin r

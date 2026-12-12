@@ -28,6 +28,11 @@ Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c
 'ElevenCrossing.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.exterior_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.endpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.TwoTargets.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.guarantee_recurrence' depends on axioms: [propext, Quot.sound]
+'ElevenCrossing.guarantee_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.strengthened_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying Base
 replaying Problem
 replaying Reduction
@@ -45,6 +50,8 @@ replaying Exclude1018
 replaying Mirror
 replaying Shape
 replaying Subdivision
+replaying Additional
+replaying TwoTargets
 replaying ElevenFold
 replaying TransientBounds
 replaying Turning

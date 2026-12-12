@@ -65,6 +65,11 @@ jobs:
           grep -Fx '#print axioms ElevenCrossing.square_bound' Audit.lean
           grep -Fx '#print axioms ElevenCrossing.exterior_cycle' Audit.lean
           grep -Fx '#print axioms ElevenCrossing.endpoint_bound' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.TwoTargets.count' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.guarantee_recurrence' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.guarantee_lower' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.strengthened_bound' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.cube_bound' Audit.lean
           lake env bash verify.sh
       - name: Reproduce the enumeration and diagrams
         run: |

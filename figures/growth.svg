@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480" role="img" aria-labelledby="title description">
 <title id="title">If H has eleven fixed points</title>
-<desc id="description">The lower bound grows by a factor of eleven with each iteration. The vertical scale is logarithmic.</desc>
+<desc id="description">Lower bounds for the number of fixed points of each iterate. The vertical scale is logarithmic.</desc>
 <rect width="1120" height="480" fill="#ffffff"/>
 <text x="38" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#142f41">If H has eleven fixed points</text>
-<text x="38" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">The lower bound grows by a factor of eleven with each iteration. The vertical scale is logarithmic.</text>
+<text x="38" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">Lower bounds for the number of fixed points of each iterate. The vertical scale is logarithmic.</text>
 <path d="M125,406.0 L1082,406.0" stroke="#cbdbdf" stroke-width="1.5"/>
 <text x="114" y="412.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">1</text>
 <path d="M125,360.0 L1082,360.0" stroke="#cbdbdf" stroke-width="1.5"/>
@@ -20,32 +20,38 @@
 <text x="114" y="136.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">1,000,000</text>
 <circle cx="145" cy="358.1" r="9" fill="#ffffff"/>
 <circle cx="145" cy="358.1" r="6" fill="#006c60"/>
+<rect x="87" y="321.1" width="116" height="22" rx="0" fill="#ffffff"/>
 <text x="145" y="341.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">11</text>
 <text x="145" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">1</text>
-<path d="M145,358.1 L316,310.19" stroke="#006c60" stroke-width="4"/>
-<circle cx="316" cy="310.19" r="9" fill="#ffffff"/>
-<circle cx="316" cy="310.19" r="6" fill="#006c60"/>
-<text x="316" y="293.19" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">121</text>
+<path d="M145,358.1 L316,308.3" stroke="#006c60" stroke-width="4"/>
+<circle cx="316" cy="308.3" r="9" fill="#ffffff"/>
+<circle cx="316" cy="308.3" r="6" fill="#006c60"/>
+<rect x="258" y="271.3" width="116" height="22" rx="0" fill="#ffffff"/>
+<text x="316" y="291.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">133</text>
 <text x="316" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">2</text>
-<path d="M316,310.19 L487,262.29" stroke="#006c60" stroke-width="4"/>
-<circle cx="487" cy="262.29" r="9" fill="#ffffff"/>
-<circle cx="487" cy="262.29" r="6" fill="#006c60"/>
-<text x="487" y="245.29000000000002" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">1,331</text>
+<path d="M316,308.3 L487,259.52" stroke="#006c60" stroke-width="4"/>
+<circle cx="487" cy="259.52" r="9" fill="#ffffff"/>
+<circle cx="487" cy="259.52" r="6" fill="#006c60"/>
+<rect x="429" y="222.51999999999998" width="116" height="22" rx="0" fill="#ffffff"/>
+<text x="487" y="242.51999999999998" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">1,529</text>
 <text x="487" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">3</text>
-<path d="M487,262.29 L658,214.38" stroke="#006c60" stroke-width="4"/>
-<circle cx="658" cy="214.38" r="9" fill="#ffffff"/>
-<circle cx="658" cy="214.38" r="6" fill="#006c60"/>
-<text x="658" y="197.38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">14,641</text>
+<path d="M487,259.52 L658,210.69" stroke="#006c60" stroke-width="4"/>
+<circle cx="658" cy="210.69" r="9" fill="#ffffff"/>
+<circle cx="658" cy="210.69" r="6" fill="#006c60"/>
+<rect x="600" y="173.69" width="116" height="22" rx="0" fill="#ffffff"/>
+<text x="658" y="193.69" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">17,617</text>
 <text x="658" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">4</text>
-<path d="M658,214.38 L829,166.48" stroke="#006c60" stroke-width="4"/>
-<circle cx="829" cy="166.48" r="9" fill="#ffffff"/>
-<circle cx="829" cy="166.48" r="6" fill="#006c60"/>
-<text x="829" y="149.48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">161,051</text>
+<path d="M658,210.69 L829,161.86" stroke="#006c60" stroke-width="4"/>
+<circle cx="829" cy="161.86" r="9" fill="#ffffff"/>
+<circle cx="829" cy="161.86" r="6" fill="#006c60"/>
+<rect x="771" y="124.86000000000001" width="116" height="22" rx="0" fill="#ffffff"/>
+<text x="829" y="144.86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">202,961</text>
 <text x="829" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">5</text>
-<path d="M829,166.48 L1000,118.58" stroke="#006c60" stroke-width="4"/>
-<circle cx="1000" cy="118.58" r="9" fill="#ffffff"/>
-<circle cx="1000" cy="118.58" r="6" fill="#006c60"/>
-<text x="1000" y="101.58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">1,771,561</text>
+<path d="M829,161.86 L1000,113.03" stroke="#006c60" stroke-width="4"/>
+<circle cx="1000" cy="113.03" r="9" fill="#ffffff"/>
+<circle cx="1000" cy="113.03" r="6" fill="#006c60"/>
+<rect x="942" y="76.03" width="116" height="22" rx="0" fill="#ffffff"/>
+<text x="1000" y="96.03" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">2,338,273</text>
 <text x="1000" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">6</text>
 <text x="565" y="465" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">Number of iterations of H</text>
 </svg>

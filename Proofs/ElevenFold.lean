@@ -1,4 +1,4 @@
-import Subdivision
+import TwoTargets
 
 /-!
 # Eleven branches in the third class
@@ -11,21 +11,24 @@ namespace ElevenCrossing
 
 open Set
 
-theorem Config.elevenFold {f g x} (c : Config f g x) {u v : ℝ}
+theorem Config.elevenFold {f g x} (c : Config f g x) {m u v : ℝ}
+    (hm : 0 ≤ m) (left : ∃ t, m ≤ t ∧ t < u ∧ (f ∘ g) t ≤ u)
     (hu : u ∈ Icc 0 (x 1)) (hv : v ∈ Icc (x 11) 1)
     (hit0 : ∃ t ∈ Icc u (x 1), v ≤ (f ∘ g) t)
-    (hit1 : ∃ t ∈ Icc (x 1) (x 2), (f ∘ g) t ≤ u)
+    (hit1 : ∃ t ∈ Icc (x 1) (x 2), (f ∘ g) t ≤ m)
     (hit2 : ∃ t ∈ Icc (x 2) (x 3), v ≤ (f ∘ g) t)
     (hit3 : ∃ t ∈ Icc (x 3) (x 4), (f ∘ g) t ≤ u)
     (hit4 : ∃ t ∈ Icc (x 4) (x 5), v ≤ (f ∘ g) t)
-    (hit5 : ∃ t ∈ Icc (x 5) (x 6), (f ∘ g) t ≤ u)
+    (hit5 : ∃ t ∈ Icc (x 5) (x 6), (f ∘ g) t ≤ m)
     (hit6 : ∃ t ∈ Icc (x 6) (x 7), v ≤ (f ∘ g) t)
     (hit7 : ∃ t ∈ Icc (x 7) (x 8), (f ∘ g) t ≤ u)
     (hit8 : ∃ t ∈ Icc (x 8) (x 9), v ≤ (f ∘ g) t)
-    (hit9 : ∃ t ∈ Icc (x 9) (x 10), (f ∘ g) t ≤ u)
+    (hit9 : ∃ t ∈ Icc (x 9) (x 10), (f ∘ g) t ≤ m)
     (hit10 : ∃ t ∈ Icc (x 10) (x 11), v ≤ (f ∘ g) t)
     (hit11 : ∃ t ∈ Icc (x 11) v, (f ∘ g) t ≤ u) :
-    Horseshoe (f ∘ g) 11 := by
+    Horseshoe (f ∘ g) 11 ∧ Growth (f ∘ g) := by
+  obtain ⟨w,mw,wu,ew⟩ := left
+  have mu := mw.trans wu.le
   obtain ⟨t0, h0, e0⟩ := hit0
   obtain ⟨t1, h1, e1⟩ := hit1
   obtain ⟨t2, h2, e2⟩ := hit2
@@ -38,6 +41,12 @@ theorem Config.elevenFold {f g x} (c : Config f g x) {u v : ℝ}
   obtain ⟨t9, h9, e9⟩ := hit9
   obtain ⟨t10, h10, e10⟩ := hit10
   obtain ⟨t11, h11, e11⟩ := hit11
+  have em1 := e1
+  have e1 := e1.trans mu
+  have em5 := e5
+  have e5 := e5.trans mu
+  have em9 := e9
+  have e9 := e9.trans mu
   have uv := hu.2.trans_lt ((c.xs (show 1 < 11 by decide)).trans_le hv.1)
   have a0 : t0 < t1 := (h0.2.trans h1.1).lt_of_ne (by
     rintro rfl
@@ -95,6 +104,21 @@ theorem Config.elevenFold {f g x} (c : Config f g x) {u v : ℝ}
   have p8 := p7.join (.one a8 (.inr ⟨b8,b9⟩))
   have p9 := p8.join (.one a9 (.inl ⟨b9,b10⟩))
   have p10 := p9.join (.one a10 (.inr ⟨b10,b11⟩))
-  exact ⟨t0,t11,hu.1.trans h0.1,h11.2.trans hv.2,p10⟩
+  refine ⟨⟨t0,t11,hu.1.trans h0.1,h11.2.trans hv.2,p10⟩, ?_⟩
+  apply TwoTargets.count _ (c.cf.comp c.cg c.mg) (c.mf.comp c.mg)
+  have s0 : Blocks (f ∘ g) m u v t0 t1 0 1 := .broad a0 (.inr ⟨e0,em1⟩)
+  have s1 := s0.join (.broad a1 (.inl ⟨em1,e2⟩))
+  have s2 := s1.join (.narrow a2 (.inr ⟨e2,e3⟩))
+  have s3 := s2.join (.narrow a3 (.inl ⟨e3,e4⟩))
+  have s4 := s3.join (.broad a4 (.inr ⟨e4,em5⟩))
+  have s5 := s4.join (.broad a5 (.inl ⟨em5,e6⟩))
+  have s6 := s5.join (.narrow a6 (.inr ⟨e6,e7⟩))
+  have s7 := s6.join (.narrow a7 (.inl ⟨e7,e8⟩))
+  have s8 := s7.join (.broad a8 (.inr ⟨e8,em9⟩))
+  have s9 := s8.join (.broad a9 (.inl ⟨em9,e10⟩))
+  have s10 := s9.join (.narrow a10 (.inr ⟨e10,e11⟩))
+  have extra : Blocks (f ∘ g) m u v w t0 1 0 :=
+    .narrow (wu.trans_le h0.1) (.inl ⟨ew,e0⟩)
+  exact ⟨m,u,v,w,t0,t11,hm,mw,wu,h0.1,h11.2,hv.2,s10,extra.join s10,.inl ⟨ew,e0⟩⟩
 
 end ElevenCrossing

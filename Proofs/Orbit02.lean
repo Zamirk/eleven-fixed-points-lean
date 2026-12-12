@@ -1,5 +1,6 @@
 import Turning
 import ElevenFold
+import Additional
 
 /-!
 Interval order certificate. A and B stand for 10 and 11.
@@ -28,7 +29,7 @@ theorem bridge2 {f g x} (c : Config f g x) (thin : Thin f g x)
     (ef8 : f (x 8) = x 6) (eg8 : g (x 8) = x 4)
     (ef9 : f (x 9) = x 5) (eg9 : g (x 9) = x 7)
     (ef10 : f (x 10) = x 2) (eg10 : g (x 10) = x 6)
-    (ef11 : f (x 11) = x 1) (eg11 : g (x 11) = x 5) : Outcome f g x ∧ Horseshoe (f ∘ g) 11 := by
+    (ef11 : f (x 11) = x 1) (eg11 : g (x 11) = x 5) : Outcome f g x ∧ Horseshoe (f ∘ g) 11 ∧ Growth (f ∘ g) := by
   have ux7 : x 7 ∈ J := c.unit 7 (by decide) (by decide)
   have ux8 : x 8 ∈ J := c.unit 8 (by decide) (by decide)
   have d1 : x 7 < x 8 := c.xs (show 7 < 8 by decide)
@@ -421,175 +422,253 @@ theorem bridge2 {f g x} (c : Config f g x) (thin : Thin f g x)
   have d330 : pt111 < F3 := lt_of_lt_of_le d327 d329
   have d331 : h3 ≤ h7 := I3.gf.boundL ep111 d318.le d330.le
   have d332 : ha1 ≤ h7 := le_trans d302 d331
-  obtain ⟨pt131, hp131, ep131⟩ := I9.gf.low
   obtain ⟨f2, F2, g2, G2, h2, H2, I2⟩ := c.frame ux2 ux3 d43.le
+  have d333 : g2 ≤ x 1 := I2.gI.boundL eg3 d43.le (le_refl (x 3))
+  have d334 : x 2 ≤ G4 := I4.gI.boundR eg4 (le_refl (x 4)) d13.le
+  have d335 : x 1 < G4 := lt_of_lt_of_le d12 d334
+  have d336 : x 1 < g4 := I4.fg.escapeLL ef1 d335.le d38
+  have d337 : g2 < g4 := lt_of_le_of_lt d333 d336
+  have d338 : g2 < pt80 := lt_of_lt_of_le d337 hp80.1
+  have d339 : x 10 ≤ G2 := I2.gI.boundR eg2 (le_refl (x 2)) d43.le
+  have d340 : G4 < G2 := lt_of_lt_of_le d89 d339
+  have d341 : pt80 < G2 := lt_of_le_of_lt hp80.2 d340
+  have d342 : H4 ≤ H2 := I2.fg.boundR ep80 d338.le d341.le
+  have d343 : g6 < G7 := lt_of_lt_of_le d112 d70
+  have d344 : g6 < pt80 := lt_of_lt_of_le d343 d82.le
+  have d345 : pt80 < H8 := lt_of_le_of_lt hp80.2 d145
+  have d346 : pt80 < G5 := lt_of_lt_of_le d345 d155
+  have d347 : g4 < x 3 := lt_of_le_of_lt d41 d43
+  have d348 : x 3 < G4 := lt_of_lt_of_le d248 d29
+  have d349 : x 7 ≤ H4 := I4.fg.boundR ef3 d347.le d348.le
+  have d350 : H5 < H4 := lt_of_lt_of_le d159 d349
+  have d351 : pt80 < g5 := I5.fg.escapeLR ep80 d346.le d350
+  have d352 : g5 ≤ G6 := le_trans d147 d94
+  have d353 : pt80 < G6 := lt_of_lt_of_le d351 d352
+  have d354 : H4 ≤ H6 := I6.fg.boundR ep80 d344.le d353.le
+  obtain ⟨pt51, hp51, ep51⟩ := I1.gf.low
+  have d355 : f9 ≤ x 2 := I9.fI.boundL ef10 d20.le (le_refl (x 10))
+  have d356 : f9 < f1 := lt_of_le_of_lt d355 d55
+  have d357 : f9 < pt51 := lt_of_lt_of_le d356 hp51.1
+  have d358 : f1 < x 5 := lt_of_le_of_lt d280 d16
+  have d359 : F1 < x 5 := I1.gf.escapeRR eg5 d358.le d53
+  have d360 : x 5 ≤ F9 := I9.fI.boundR ef9 (le_refl (x 9)) d20.le
+  have d361 : F1 < F9 := lt_of_lt_of_le d359 d360
+  have d362 : pt51 < F9 := lt_of_le_of_lt hp51.2 d361
+  have d363 : h9 ≤ h1 := I9.gf.boundL ep51 d357.le d362.le
+  have uh1 : h1 ∈ J := inJ ux1 ux2 (c.mf.comp c.mg) I1.hI.low
+  obtain ⟨pt131, hp131, ep131⟩ := I9.gf.low
   have s2 : ∀ t ∈ Icc (x 2) (x 3), t ≤ (f ∘ g) t := c.sg 2 (by decide) (by decide)
-  have d333 : x 2 ≤ h2 := I2.hI.up s2
+  have d364 : x 2 ≤ h2 := I2.hI.up s2
   obtain ⟨pt123, hp123, ep123⟩ := I9.fI.low
-  have d334 : g2 ≤ x 1 := I2.gI.boundL eg3 d43.le (le_refl (x 3))
-  have d335 : x 1 < x 6 := lt_of_lt_of_le d243 d25.le
-  have d336 : x 1 < x 7 := lt_of_lt_of_le d335 d3.le
-  have d337 : x 1 < x 8 := lt_of_lt_of_le d336 d1.le
-  have d338 : x 1 < x 9 := lt_of_lt_of_le d337 d6.le
-  have d339 : x 1 < pt123 := lt_of_lt_of_le d338 hp123.1
-  have d340 : g2 < pt123 := lt_of_le_of_lt d334 d339
-  have d341 : x 10 ≤ G2 := I2.gI.boundR eg2 (le_refl (x 2)) d43.le
-  have d342 : pt123 ≤ G2 := le_trans hp123.2 d341
-  have d343 : h2 ≤ f9 := I2.fg.boundL ep123 d340.le d342
-  have d344 : x 2 ≤ f9 := le_trans d333 d343
-  have d345 : x 2 ≤ pt131 := le_trans d344 hp131.1
-  have d346 : f9 ≤ x 2 := I9.fI.boundL ef10 d20.le (le_refl (x 10))
-  have d347 : x 2 < pt65 := lt_of_lt_of_le d43 hp65.1
-  have d348 : f9 < pt65 := lt_of_le_of_lt d346 d347
-  have d349 : pt65 < x 5 := lt_of_le_of_lt hp65.2 d13
-  have d350 : x 5 ≤ F9 := I9.fI.boundR ef9 (le_refl (x 9)) d20.le
-  have d351 : pt65 < F9 := lt_of_lt_of_le d349 d350
-  have d352 : h9 ≤ g3 := I9.gf.boundL ep65 d348.le d351.le
-  have d353 : h9 ≤ pt69 := le_trans d352 hp69.1
-  have d354 : g3 < x 3 := lt_of_le_of_lt d288 d63
-  have d355 : G3 < x 3 := I3.fg.escapeRR ef3 d354.le d293
-  have d356 : x 3 < G2 := lt_of_lt_of_le d249 d341
-  have d357 : G3 < G2 := lt_of_lt_of_le d355 d356.le
-  have d358 : pt69 < G2 := lt_of_le_of_lt hp69.2 d357
-  have d359 : f3 ≤ pt105 := le_trans d303 hp105.1
-  have d360 : pt105 ≤ F3 := le_trans hp105.2 d328
-  have d361 : h3 ≤ g7 := I3.gf.boundL ep105 d359 d360
-  have d362 : h3 ≤ pt109 := le_trans d361 hp109.1
-  have d363 : g4 ≤ h2 := le_trans d41 d333
-  have d364 : pt109 < h2 := lt_of_lt_of_le d40 d363
-  have d365 : h3 < h2 := lt_of_le_of_lt d362 d364
-  have d366 : pt69 < g2 := I2.fg.escapeLL ep69 d358.le d365
-  have d367 : h9 < g2 := lt_of_le_of_lt d353 d366
-  have d368 : x 3 < pt131 := I2.gI.escapeRL ep131 d345 d367
+  have d365 : x 1 < x 6 := lt_of_lt_of_le d243 d25.le
+  have d366 : x 1 < x 7 := lt_of_lt_of_le d365 d3.le
+  have d367 : x 1 < x 8 := lt_of_lt_of_le d366 d1.le
+  have d368 : x 1 < x 9 := lt_of_lt_of_le d367 d6.le
+  have d369 : x 1 < pt123 := lt_of_lt_of_le d368 hp123.1
+  have d370 : g2 < pt123 := lt_of_le_of_lt d333 d369
+  have d371 : pt123 ≤ G2 := le_trans hp123.2 d339
+  have d372 : h2 ≤ f9 := I2.fg.boundL ep123 d370.le d371
+  have d373 : x 2 ≤ f9 := le_trans d364 d372
+  have d374 : x 2 ≤ pt131 := le_trans d373 hp131.1
+  have d375 : x 2 < pt65 := lt_of_lt_of_le d43 hp65.1
+  have d376 : f9 < pt65 := lt_of_le_of_lt d355 d375
+  have d377 : pt65 < x 5 := lt_of_le_of_lt hp65.2 d13
+  have d378 : pt65 < F9 := lt_of_lt_of_le d377 d360
+  have d379 : h9 ≤ g3 := I9.gf.boundL ep65 d376.le d378.le
+  have d380 : h9 ≤ pt69 := le_trans d379 hp69.1
+  have d381 : g3 < x 3 := lt_of_le_of_lt d288 d63
+  have d382 : G3 < x 3 := I3.fg.escapeRR ef3 d381.le d293
+  have d383 : x 3 < G2 := lt_of_lt_of_le d249 d339
+  have d384 : G3 < G2 := lt_of_lt_of_le d382 d383.le
+  have d385 : pt69 < G2 := lt_of_le_of_lt hp69.2 d384
+  have d386 : f3 ≤ pt105 := le_trans d303 hp105.1
+  have d387 : pt105 ≤ F3 := le_trans hp105.2 d328
+  have d388 : h3 ≤ g7 := I3.gf.boundL ep105 d386 d387
+  have d389 : h3 ≤ pt109 := le_trans d388 hp109.1
+  have d390 : g4 ≤ h2 := le_trans d41 d364
+  have d391 : pt109 < h2 := lt_of_lt_of_le d40 d390
+  have d392 : h3 < h2 := lt_of_le_of_lt d389 d391
+  have d393 : pt69 < g2 := I2.fg.escapeLL ep69 d385.le d392
+  have d394 : h9 < g2 := lt_of_le_of_lt d380 d393
+  have d395 : x 3 < pt131 := I2.gI.escapeRL ep131 d374 d394
   obtain ⟨pt62, hp62, ep62⟩ := I2.gf.high
-  have d369 : f9 < x 3 := lt_of_le_of_lt d346 d43
-  have d370 : x 4 ≤ F2 := I2.fI.boundR ef2 (le_refl (x 2)) d43.le
-  have d371 : x 3 < F2 := lt_of_lt_of_le d15 d370
-  have d372 : x 1 < h2 := lt_of_lt_of_le d12 d333
-  have d373 : x 3 < f2 := I2.gf.escapeLL eg3 d371.le d372
-  have d374 : f9 < f2 := lt_of_lt_of_le d369 d373.le
-  have d375 : f9 < pt62 := lt_of_lt_of_le d374 hp62.1
-  have d376 : g2 < x 5 := lt_of_le_of_lt d334 d243
-  have d377 : x 5 < x 10 := lt_of_lt_of_le d28 d20.le
-  have d378 : x 5 < G2 := lt_of_lt_of_le d377 d341
-  have d379 : x 11 ≤ H2 := I2.fg.boundR ef5 d376.le d378.le
-  have d380 : H9 < H2 := lt_of_lt_of_le d127 d379
-  have d381 : F9 < pt62 := I9.gf.escapeRR ep62 d375.le d380
-  have d382 : F9 < F2 := lt_of_lt_of_le d381 hp62.2
-  have d383 : pt131 < F2 := lt_of_le_of_lt hp131.2 d382
-  have d384 : x 3 < F9 := lt_of_lt_of_le d16 d350
-  have d385 : h9 ≤ x 1 := I9.gf.boundL eg3 d369.le d384.le
-  have d386 : h9 < h2 := lt_of_le_of_lt d385 d372
-  have d387 : pt131 < f2 := I2.gf.escapeLL ep131 d383.le d386
-  have d388 : f2 ≤ x 4 := I2.fI.boundL ef2 (le_refl (x 2)) d43.le
-  have d389 : pt131 < x 4 := lt_of_lt_of_le d387 d388
-  have d390 : g3 ≤ h9 := I3.gI.boundL ep131 d368.le d389.le
-  have d391 : h1 ≤ h9 := le_trans d284 d390
+  have d396 : f9 < x 3 := lt_of_le_of_lt d355 d43
+  have d397 : x 4 ≤ F2 := I2.fI.boundR ef2 (le_refl (x 2)) d43.le
+  have d398 : x 3 < F2 := lt_of_lt_of_le d15 d397
+  have d399 : x 1 < h2 := lt_of_lt_of_le d12 d364
+  have d400 : x 3 < f2 := I2.gf.escapeLL eg3 d398.le d399
+  have d401 : f9 < f2 := lt_of_lt_of_le d396 d400.le
+  have d402 : f9 < pt62 := lt_of_lt_of_le d401 hp62.1
+  have d403 : g2 < x 5 := lt_of_le_of_lt d333 d243
+  have d404 : x 5 < x 10 := lt_of_lt_of_le d28 d20.le
+  have d405 : x 5 < G2 := lt_of_lt_of_le d404 d339
+  have d406 : x 11 ≤ H2 := I2.fg.boundR ef5 d403.le d405.le
+  have d407 : H9 < H2 := lt_of_lt_of_le d127 d406
+  have d408 : F9 < pt62 := I9.gf.escapeRR ep62 d402.le d407
+  have d409 : F9 < F2 := lt_of_lt_of_le d408 hp62.2
+  have d410 : pt131 < F2 := lt_of_le_of_lt hp131.2 d409
+  have d411 : x 3 < F9 := lt_of_lt_of_le d16 d360
+  have d412 : h9 ≤ x 1 := I9.gf.boundL eg3 d396.le d411.le
+  have d413 : h9 < h2 := lt_of_le_of_lt d412 d399
+  have d414 : pt131 < f2 := I2.gf.escapeLL ep131 d410.le d413
+  have d415 : f2 ≤ x 4 := I2.fI.boundL ef2 (le_refl (x 2)) d43.le
+  have d416 : pt131 < x 4 := lt_of_lt_of_le d414 d415
+  have d417 : g3 ≤ h9 := I3.gI.boundL ep131 d395.le d416.le
+  have d418 : h1 ≤ h9 := le_trans d284 d417
   obtain ⟨pt89, hp89, ep89⟩ := I5.fg.low
-  have d392 : x 8 ≤ G5 := I5.gI.boundR eg6 d25.le (le_refl (x 6))
-  have d393 : x 6 < G5 := lt_of_lt_of_le d93 d392
-  have d394 : x 6 < g5 := I5.fg.escapeLR ef6 d393.le d162
-  have d395 : g9 < g5 := lt_of_le_of_lt d117 d394
-  have d396 : g9 < pt89 := lt_of_lt_of_le d395 hp89.1
+  have d419 : x 8 ≤ G5 := I5.gI.boundR eg6 d25.le (le_refl (x 6))
+  have d420 : x 6 < G5 := lt_of_lt_of_le d93 d419
+  have d421 : x 6 < g5 := I5.fg.escapeLR ef6 d420.le d162
+  have d422 : g9 < g5 := lt_of_le_of_lt d117 d421
+  have d423 : g9 < pt89 := lt_of_lt_of_le d422 hp89.1
   obtain ⟨pt86, hp86, ep86⟩ := I5.gI.high
-  have d397 : f8 ≤ x 5 := I8.fI.boundL ef9 d6.le (le_refl (x 9))
-  have d398 : f8 ≤ pt86 := le_trans d397 hp86.1
-  have d399 : x 6 ≤ F8 := I8.fI.boundR ef8 (le_refl (x 8)) d6.le
-  have d400 : pt86 ≤ F8 := le_trans hp86.2 d399
-  have d401 : G5 ≤ H8 := I8.gf.boundR ep86 d398 d400
-  have d402 : pt89 ≤ H8 := le_trans hp89.2 d401
+  have d424 : f8 ≤ x 5 := I8.fI.boundL ef9 d6.le (le_refl (x 9))
+  have d425 : f8 ≤ pt86 := le_trans d424 hp86.1
+  have d426 : x 6 ≤ F8 := I8.fI.boundR ef8 (le_refl (x 8)) d6.le
+  have d427 : pt86 ≤ F8 := le_trans hp86.2 d426
+  have d428 : G5 ≤ H8 := I8.gf.boundR ep86 d425 d427
+  have d429 : pt89 ≤ H8 := le_trans hp89.2 d428
   obtain ⟨pt120, hp120, ep120⟩ := I8.fg.high
-  have d403 : x 4 ≤ G8 := I8.gI.boundR eg8 (le_refl (x 8)) d6.le
-  have d404 : x 3 < G8 := lt_of_lt_of_le d15 d403
-  have d405 : x 7 < h8 := lt_of_lt_of_le d1 d109
-  have d406 : x 3 < g8 := I8.fg.escapeLL ef3 d404.le d405
-  have d407 : g6 < g8 := lt_of_le_of_lt d90 d406
-  have d408 : g6 < pt120 := lt_of_lt_of_le d407 hp120.1
-  have d409 : G8 < G6 := lt_of_lt_of_le d111 d94
-  have d410 : pt120 < G6 := lt_of_le_of_lt hp120.2 d409
-  have d411 : H8 ≤ H6 := I6.fg.boundR ep120 d408.le d410.le
-  have d412 : H8 ≤ G9 := le_trans d411 d125
-  have d413 : pt89 ≤ G9 := le_trans d402 d412
-  have d414 : h9 ≤ h5 := I9.fg.boundL ep89 d396.le d413
-  have d415 : h1 ≤ h5 := le_trans d391 d414
+  have d430 : x 4 ≤ G8 := I8.gI.boundR eg8 (le_refl (x 8)) d6.le
+  have d431 : x 3 < G8 := lt_of_lt_of_le d15 d430
+  have d432 : x 7 < h8 := lt_of_lt_of_le d1 d109
+  have d433 : x 3 < g8 := I8.fg.escapeLL ef3 d431.le d432
+  have d434 : g6 < g8 := lt_of_le_of_lt d90 d433
+  have d435 : g6 < pt120 := lt_of_lt_of_le d434 hp120.1
+  have d436 : G8 < G6 := lt_of_lt_of_le d111 d94
+  have d437 : pt120 < G6 := lt_of_le_of_lt hp120.2 d436
+  have d438 : H8 ≤ H6 := I6.fg.boundR ep120 d435.le d437.le
+  have d439 : H8 ≤ G9 := le_trans d438 d125
+  have d440 : pt89 ≤ G9 := le_trans d429 d439
+  have d441 : h9 ≤ h5 := I9.fg.boundL ep89 d423.le d440
+  have d442 : h1 ≤ h5 := le_trans d418 d441
   obtain ⟨pt171, hp171, ep171⟩ := Ia1.gf.low
   obtain ⟨pt164, hp164, ep164⟩ := Ia1.fI.high
-  have d416 : g5 < pt164 := lt_of_lt_of_le d199 hp164.1
-  have d417 : pt164 ≤ G5 := le_trans hp164.2 d156
-  have d418 : Fa1 ≤ H5 := I5.fg.boundR ep164 d416.le d417
-  have d419 : x 7 ≤ F2 := I2.fI.boundR ef3 d43.le (le_refl (x 3))
-  have d420 : H5 < F2 := lt_of_lt_of_le d159 d419
-  have d421 : Fa1 < F2 := lt_of_le_of_lt d418 d420
-  have d422 : pt171 < F2 := lt_of_le_of_lt hp171.2 d421
-  have d423 : ha1 < h2 := lt_of_le_of_lt d302 d365
-  have d424 : pt171 < f2 := I2.gf.escapeLL ep171 d422.le d423
-  have d425 : pt171 < x 4 := lt_of_lt_of_le d424 d388
-  have d426 : h5 ≤ g3 := le_trans d279 d284
+  have d443 : g5 < pt164 := lt_of_lt_of_le d199 hp164.1
+  have d444 : pt164 ≤ G5 := le_trans hp164.2 d156
+  have d445 : Fa1 ≤ H5 := I5.fg.boundR ep164 d443.le d444
+  have d446 : x 7 ≤ F2 := I2.fI.boundR ef3 d43.le (le_refl (x 3))
+  have d447 : H5 < F2 := lt_of_lt_of_le d159 d446
+  have d448 : Fa1 < F2 := lt_of_le_of_lt d445 d447
+  have d449 : pt171 < F2 := lt_of_le_of_lt hp171.2 d448
+  have d450 : ha1 < h2 := lt_of_le_of_lt d302 d392
+  have d451 : pt171 < f2 := I2.gf.escapeLL ep171 d449.le d450
+  have d452 : pt171 < x 4 := lt_of_lt_of_le d451 d415
+  have d453 : h5 ≤ g3 := le_trans d279 d284
   obtain ⟨pt163, hp163, ep163⟩ := Ia1.fI.low
-  have d431 : g5 < pt163 := lt_of_lt_of_le d199 hp163.1
-  have d432 : pt163 ≤ G5 := le_trans hp163.2 d156
-  have d433 : h5 ≤ fa1 := I5.fg.boundL ep163 d431.le d432
-  have d434 : h5 ≤ pt171 := le_trans d433 hp171.1
-  have d437 : h3 < ha0 := lt_of_le_of_lt d331 d232
-  have d438 : ha1 < ha0 := lt_of_le_of_lt d302 d437
-  have d441 : h5 ≤ h7 := by
+  have d458 : g5 < pt163 := lt_of_lt_of_le d199 hp163.1
+  have d459 : pt163 ≤ G5 := le_trans hp163.2 d156
+  have d460 : h5 ≤ fa1 := I5.fg.boundL ep163 d458.le d459
+  have d461 : h5 ≤ pt171 := le_trans d460 hp171.1
+  have d464 : h3 < ha0 := lt_of_le_of_lt d331 d232
+  have d465 : ha1 < ha0 := lt_of_le_of_lt d302 d464
+  have d468 : h5 ≤ h7 := by
     apply le_of_not_gt
     intro opp
-    have d427 : h7 < g3 := lt_of_lt_of_le opp d426
-    have d428 : ha1 < g3 := lt_of_le_of_lt d332 d427
-    have d429 : pt171 < x 3 := I3.gI.escapeLL ep171 d425.le d428
-    have d430 : pt171 < Fa0 := lt_of_lt_of_le d429 d65
-    have d435 : h7 < pt171 := lt_of_lt_of_le opp d434
-    have d436 : fa0 < pt171 := lt_of_le_of_lt d61 d435
-    have d439 : Fa0 < pt171 := Ia0.gf.escapeRL ep171 d436.le d438
-    have d440 : pt171 < pt171 := lt_of_lt_of_le d430 d439.le
-    exact (lt_irrefl _) d440
-  have d442 : h1 ≤ h7 := le_trans d415 d441
-  have d443 : x 2 ≤ G4 := I4.gI.boundR eg4 (le_refl (x 4)) d13.le
-  have d444 : x 1 < G4 := lt_of_lt_of_le d12 d443
-  have d445 : x 1 < g4 := I4.fg.escapeLL ef1 d444.le d38
-  have d446 : g2 < g4 := lt_of_le_of_lt d334 d445
-  have d447 : g2 < pt80 := lt_of_lt_of_le d446 hp80.1
-  have d448 : G4 < G2 := lt_of_lt_of_le d89 d341
-  have d449 : pt80 < G2 := lt_of_le_of_lt hp80.2 d448
-  have d450 : H4 ≤ H2 := I2.fg.boundR ep80 d447.le d449.le
-  have d451 : g6 < G7 := lt_of_lt_of_le d112 d70
-  have d452 : g6 < pt80 := lt_of_lt_of_le d451 d82.le
-  have d453 : pt80 < H8 := lt_of_le_of_lt hp80.2 d145
-  have d454 : pt80 < G5 := lt_of_lt_of_le d453 d155
-  have d455 : g4 < x 3 := lt_of_le_of_lt d41 d43
-  have d456 : x 3 < G4 := lt_of_lt_of_le d248 d29
-  have d457 : x 7 ≤ H4 := I4.fg.boundR ef3 d455.le d456.le
-  have d458 : H5 < H4 := lt_of_lt_of_le d159 d457
-  have d459 : pt80 < g5 := I5.fg.escapeLR ep80 d454.le d458
-  have d460 : g5 ≤ G6 := le_trans d147 d94
-  have d461 : pt80 < G6 := lt_of_lt_of_le d459 d460
-  have d462 : H4 ≤ H6 := I6.fg.boundR ep80 d452.le d461.le
-  have d463 : h9 ≤ h7 := le_trans d414 d441
+    have d454 : h7 < g3 := lt_of_lt_of_le opp d453
+    have d455 : ha1 < g3 := lt_of_le_of_lt d332 d454
+    have d456 : pt171 < x 3 := I3.gI.escapeLL ep171 d452.le d455
+    have d457 : pt171 < Fa0 := lt_of_lt_of_le d456 d65
+    have d462 : h7 < pt171 := lt_of_lt_of_le opp d461
+    have d463 : fa0 < pt171 := lt_of_le_of_lt d61 d462
+    have d466 : Fa0 < pt171 := Ia0.gf.escapeRL ep171 d463.le d465
+    have d467 : pt171 < pt171 := lt_of_lt_of_le d457 d466.le
+    exact (lt_irrefl _) d467
+  have d469 : h1 ≤ h7 := le_trans d442 d468
+  have d470 : h1 ≤ fa1 := le_trans d442 d460
+  obtain ⟨pt45, hp45, ep45⟩ := I1.gI.low
+  have d471 : f10 ≤ pt45 := le_trans d260 hp45.1
+  have d472 : pt45 ≤ F10 := le_trans hp45.2 d262
+  have d473 : h10 ≤ g1 := I10.gf.boundL ep45 d471 d472
+  have d474 : h10 ≤ pt49 := le_trans d473 hp49.1
+  have d475 : x 10 ≤ pt49 := le_trans d237 d474
+  have d476 : x 2 < G10 := lt_of_lt_of_le d75 d244
+  have d477 : x 4 < x 9 := lt_of_lt_of_le d107 d6.le
+  have d478 : x 4 < x 10 := lt_of_lt_of_le d477 d20.le
+  have d479 : x 4 < h10 := lt_of_lt_of_le d478 d237
+  have d480 : x 2 < g10 := I10.fg.escapeLL ef2 d476.le d479
+  have d481 : g4 < g10 := lt_of_le_of_lt d41 d480
+  have d482 : g4 < pt140 := lt_of_lt_of_le d481 hp140.1
+  have d483 : G10 < G4 := lt_of_lt_of_le d273 d79.le
+  have d484 : pt140 < G4 := lt_of_le_of_lt hp140.2 d483
+  have d485 : H10 ≤ H4 := I4.fg.boundR ep140 d482.le d484.le
+  have d486 : pt49 ≤ H4 := le_trans d265 d485
+  have d487 : g1 ≤ pt133 := le_trans d177 hp133.1
+  have d488 : pt133 ≤ G1 := le_trans hp133.2 d179
+  have d489 : h1 ≤ f10 := I1.fg.boundL ep133 d487 d488
+  have d490 : h1 ≤ pt142 := le_trans d489 hp142.1
+  have eh11 : (f ∘ g) (x 11) = x 11 := by rw [Function.comp_apply, eg11, ef5]
+  have d491 : x 11 ≤ H10 := I10.hI.boundR eh11 d22.le (le_refl (x 11))
+  have d492 : x 10 < H10 := lt_of_lt_of_le d22 d491
+  have d493 : pt142 < x 2 := (Band.point eg2).escapeLR ep142 d183 d492
+  have sa1 : ∀ t ∈ Icc (x 11) H4, (f ∘ g) t ≤ t := fun t ht => c.right t ⟨ht.1, ht.2.trans uH4.2⟩
+  have d495 : x 11 < H4 := lt_of_lt_of_le d253 d216
+  have d496 : Ha1 < H4 := Ia1.hI.strictDown sa1 (thin _ uH4 (Or.inr d495))
+  have d497 : Ha1 < H10 := lt_of_lt_of_le d496 d226
+  have d502 : h1 ≤ pt156 := le_trans d469 hp156.1
+  have d504 : x 1 < F10 := lt_of_lt_of_le d12 d262
+  have d505 : pt156 < F10 := lt_of_le_of_lt hp156.2 d504
+  have eh1 : (f ∘ g) (x 1) = x 1 := by rw [Function.comp_apply, eg1, ef11]
+  have d507 : h1 ≤ x 1 := I1.hI.boundL eh1 (le_refl (x 1)) d12.le
+  have d508 : h1 < x 2 := lt_of_le_of_lt d507 d12
+  have d509 : x 10 < pt49 := (Band.point ef10).escapeRL ep49 d475 d508
+  have d511 : h1 < ha0 := lt_of_le_of_lt d469 d232
+  have d515 : x 1 < x 10 := lt_of_lt_of_le d368 d20.le
+  have d516 : f10 < x 10 := lt_of_le_of_lt d260 d515
+  have d517 : x 6 < x 9 := lt_of_lt_of_le d93 d6.le
+  have d518 : x 6 < x 10 := lt_of_lt_of_le d517 d20.le
+  have d519 : x 6 < h10 := lt_of_lt_of_le d518 d237
+  have d520 : F10 < x 10 := I10.gf.escapeRL eg10 d516.le d519
+  have d521 : F10 < Ha0 := lt_of_lt_of_le d520 d166
+  have d523 : Fa1 < Ha0 := lt_of_le_of_lt d445 d167
+  have d528 : Fa1 ≤ x 2 := by
+    apply le_of_not_gt
+    intro opp
+    have d494 : pt142 < Fa1 := lt_of_lt_of_le d493 opp.le
+    have d498 : pt142 < fa1 := Ia1.gf.escapeLR ep142 d494.le d497
+    have d499 : h1 < fa1 := lt_of_le_of_lt d490 d498
+    have d500 : pt49 < x 11 := Ia1.fI.escapeLL ep49 d486 d499
+    have d501 : f10 ≤ h1 := I10.fI.boundL ep49 d475 d500.le
+    have d503 : f10 ≤ pt156 := le_trans d501 d502
+    have d506 : Ga0 ≤ H10 := I10.gf.boundR ep156 d503 d505.le
+    have d510 : pt49 < Ga0 := lt_of_lt_of_le d500 d174
+    have d512 : pt49 < ga0 := Ia0.fg.escapeLL ep49 d510.le d511
+    have d513 : x 10 < ga0 := lt_of_lt_of_le d509 d512.le
+    have d514 : x 10 < pt160 := lt_of_lt_of_le d513 hp160.1
+    have d522 : x 11 < pt160 := I10.fI.escapeRR ep160 d514.le d521
+    have d524 : H4 < pt160 := Ia1.fI.escapeRR ep160 d522.le d523
+    have d525 : H10 < pt160 := lt_of_le_of_lt d485 d524
+    have d526 : Ga0 < pt160 := lt_of_le_of_lt d506 d525
+    have d527 : pt160 < pt160 := lt_of_le_of_lt hp160.2 d526
+    exact (lt_irrefl _) d527
+  have d529 : x 1 < G1 := lt_of_lt_of_le d515 d255
+  have d530 : x 1 < g1 := I1.fg.escapeLR ef1 d529.le d47
+  have aux := c.additional uh1 d60 eg1 Ia1.gf d470 d528 d332
+    I1.gI d530 Ia0.fI d61 Ia0.hI d232
   refine ⟨?_, ?horse⟩
   case horse =>
-    refine c.elevenFold (u := h7) (v := H4) ⟨uh7.1, d60.le⟩ ⟨d129, uH4.2⟩
+    refine c.elevenFold (u := h7) (v := H4) uh1.1 aux ⟨uh7.1, d60.le⟩ ⟨d129, uH4.2⟩
       ?_ ?_ ?_ ?_ ?_ ?_ ?_ ?_ ?_ ?_ ?_ ?_
     · obtain ⟨t, ht, et⟩ := Ia0.hI.high
       exact ⟨t, ht, (d236).trans_eq et.symm⟩
     · obtain ⟨t, ht, et⟩ := I1.hI.low
-      exact ⟨t, ht, et.trans_le d442⟩
+      exact ⟨t, ht, et.trans_le (le_refl h1)⟩
     · obtain ⟨t, ht, et⟩ := I2.hI.high
-      exact ⟨t, ht, (d450).trans_eq et.symm⟩
+      exact ⟨t, ht, (d342).trans_eq et.symm⟩
     · obtain ⟨t, ht, et⟩ := I3.hI.low
       exact ⟨t, ht, et.trans_le d331⟩
     · obtain ⟨t, ht, et⟩ := I4.hI.high
       exact ⟨t, ht, ((le_refl H4)).trans_eq et.symm⟩
     · obtain ⟨t, ht, et⟩ := I5.hI.low
-      exact ⟨t, ht, et.trans_le d441⟩
+      exact ⟨t, ht, et.trans_le d279⟩
     · obtain ⟨t, ht, et⟩ := I6.hI.high
-      exact ⟨t, ht, (d462).trans_eq et.symm⟩
+      exact ⟨t, ht, (d354).trans_eq et.symm⟩
     · obtain ⟨t, ht, et⟩ := I7.hI.low
       exact ⟨t, ht, et.trans_le (le_refl h7)⟩
     · obtain ⟨t, ht, et⟩ := I8.hI.high
       exact ⟨t, ht, (d136).trans_eq et.symm⟩
     · obtain ⟨t, ht, et⟩ := I9.hI.low
-      exact ⟨t, ht, et.trans_le d463⟩
+      exact ⟨t, ht, et.trans_le d363⟩
     · obtain ⟨t, ht, et⟩ := I10.hI.high
       exact ⟨t, ht, (d226).trans_eq et.symm⟩
     · obtain ⟨t, ht, et⟩ := Ia1.hI.low

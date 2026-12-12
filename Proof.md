@@ -1,6 +1,6 @@
 # How to read the proof
 
-Start with [the statement of the growth theorem](Proofs/MainResult.lean#L74-L92). It produces a finite set of exactly $11^n$ distinct points fixed by $H^n$. Other points can also be fixed, and the full set may be infinite.
+Start with [the statement of the growth theorem](Proofs/MainResult.lean#L94-L109). It produces a finite set of exactly $c_n$ distinct points fixed by $H^n$, with $c_1=11$, $c_2=133$ and $c_{n+2}=11c_{n+1}+6c_n$. Other points can also be fixed, and the full set may be infinite.
 
 ## The three cases
 
@@ -62,6 +62,27 @@ Here $H$ attains values alternately above and below a common target on twelve or
 ![Schematic of eleven covering intervals. The lines show alternating inequalities, not a constructed solution.](figures/covering.svg)
 
 [ElevenFold](Proofs/ElevenFold.lean) assembles the inequalities. [Subdivision](Proofs/Subdivision.lean) uses the intermediate value theorem to subdivide each crossing into eleven further crossings. A shared endpoint in the interior maps to or beyond the edge of the target, so it cannot be counted as a fixed point twice. No monotonicity on the intervals is required.
+
+### Why six branches allow a detour
+
+Denote the twelve turning witnesses by $t_0,\ldots,t_{11}$. Put $m=\min H(I_1)$, $L=[u,x_1]$ and $R=[x_{11},v]$. [Orbit02](Proofs/Orbit02.lean) gives $f(R)\subseteq[m,x_2]$ and $\min H(R)\le u$. Choose $y\in f(R)$ with $g(y)\le u$. Since $\min g(I_1)>x_1>u$, we have $m\le y<x_1$.
+
+Now $g(x_1)=x_{11}$, so $g([y,x_1])$ covers $L$. Since $\min f(L)\le u$, some $q\in[y,x_1]$ has $H(q)\le u$. The strict inequality $\min H(L)>u$ forces $q<u$. This is the [additional crossing](Proofs/Additional.lean) on $[q,t_0]$.
+
+Every ordinary branch crosses $[u,v]$. Six of the eleven cross $[m,v]$, since the three dips at $t_1,t_5,t_9$ reach at most $m$. That wider target includes the extra interval.
+
+### Counting the returns
+
+A crossing of the narrow target yields five narrow and six wide crossings at the next step. A wide one yields six of each. Let $a_k,b_k$ count the guaranteed returns with $k$ steps remaining from a narrow or wide crossing. [TwoTargets](Proofs/TwoTargets.lean) proves the subdivision rule
+
+$$
+(a_{k+1},b_{k+1})=(5a_k+6b_k,6a_k+6b_k).
+$$
+
+1. For initial points in $[t_0,t_{11}]$, either final target covers the source. Start with $(a_0,b_0)=(1,1)$. The ordinary branches give $a_n$ returns.
+2. For initial points in $[q,t_0]$, count only final crossings of the wide target. Start with $(0,1)$. The first step crosses the narrow target, giving $a_{n-1}$ returns under this second initial condition. A counted point at the right endpoint would require $t_0=v$, which is impossible since $t_0<t_{11}\le v$.
+
+Adding the two counts gives $11+0=11$ and $127+6=133$ for the first two iterates. Both follow the same recurrence because $a_{k+2}=61a_k+66b_k=11a_{k+1}+6a_k$.
 
 ## Other consequences
 
