@@ -254,7 +254,75 @@ def separated():
     fig.save("separated")
 
 
+def check_traversals():
+    """Test the two displacement inequalities for each order and orientation.
+
+    This independent finite check infers ALL forced low and high barriers
+    from the rank gaps. The Lean proof uses only gaps 4 and 7.
+    """
+    def conflicts(p, starts_low, other_low):
+        # The endpoint images on gap i bracket every t in [lo, hi].
+        # On an odd gap, g(t) <= x_(i+1). On an even gap, g(t) >= x_i.
+        first = 4 if starts_low and other_low and inverse(p)[0] > 3 else 3
+        targets = [(first, 6, starts_low), (6, 9, not starts_low)]
+        for i, (a, b) in enumerate(zip(p, p[1:]), 1):
+            lo, hi = sorted((a, b))
+            for left, right, high in targets:
+                if lo <= left and right <= hi:
+                    if high and i % 2 == 1 and i + 1 < 9:
+                        return True
+                    if not high and i % 2 == 0 and i > 3:
+                        return True
+        return False
+
+    count = 0
+    for p in sorted(SURVIVORS):
+        for f_low, g_low in product((False, True), repeat=2):
+            assert (conflicts(p, g_low, f_low) or
+                    conflicts(inverse(p), f_low, g_low)), (p, f_low, g_low)
+            count += 1
+    assert count == 32
+    print(f"{count} rank and orientation combinations excluded")
+
+
+def traversals():
+    fig = Figure(480, "Three crossings in each direction",
+                 "Schematic only. The shaded band in each panel represents the other interval.")
+    for x, name, colour, source, target, levels in [
+        (42, "f", TEAL, "X", "Y", (265, 141, 278, 137)),
+        (590, "g", BLUE, "Y", "X", (139, 274, 141, 265)),
+    ]:
+        fig.text(x, 115, name + " crosses " + target + " three times", 21, colour, 700)
+        x0 = x + 64
+        fig.rect(x0, 159, 412, 92, PALE if source == "X" else "#e8f0fa")
+        for upper, y in [(True, 159), (False, 251)]:
+            fig.text(x0-10, y+6, "high" if upper else "low", 18, SLATE, align="end")
+            fig.line(x0, y, x0+412, y, colour, 1.5, True)
+        positions = [x0, x0+125, x0+302, x0+412]
+        for j, (xx, yy) in enumerate(zip(positions, levels)):
+            if j:
+                fig.line(positions[j-1], levels[j-1], xx, yy, colour, 3.5)
+            fig.dot(xx, yy, 6, colour)
+            fig.text(xx, 310, source+str(j), 19, INK, 600, "middle")
+    fig.line(40, 335, 1080, 335)
+    fig.text(40, 370, "Fixed points forced by the theorem", 21, INK, 700)
+    for i, colour in enumerate((TEAL, BLUE, TEAL)):
+        x = 56 + 335 * i
+        fig.line(x, 411, x+335, 411, LINE, 3)
+        fig.line(x, 400, x, 422, SLATE, 2)
+        for k in (0.25, 0.5, 0.75):
+            fig.dot(x+335*k, 411, 7.5, colour)
+        fig.text(x+167.5, 454, "at least 3", 19, colour, 700, "middle")
+    fig.line(1061, 400, 1061, 422, SLATE, 2)
+    fig.text(1078, 370, "At least 9 inside Y and at least 13 on the full unit interval.",
+             19, SLATE, align="end")
+    fig.save("traversals")
+
+
+
 if __name__ == "__main__":
+    check_traversals()
+    traversals()
     growth()
     patterns()
     matrices()

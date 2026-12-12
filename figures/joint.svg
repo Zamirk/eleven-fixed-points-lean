@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="548" viewBox="0 0 1120 548" role="img" aria-labelledby="title desc">
+<title id="title">Extra inputs that repeat a fixed point’s two outputs</title>
+<desc id="desc">The eleven fixed points are shown in order. Case A repeats rank six on both sides. Case B repeats ranks two and ten. Case C repeats four different ranks in four gaps.</desc>
+<rect width="1120" height="548" fill="#ffffff"/>
+<text font-family="Arial, sans-serif" x="35" y="47" text-anchor="start" font-size="30" font-weight="700" fill="#132f44">Where both maps repeat a pair of outputs</text>
+<text font-family="Arial, sans-serif" x="35" y="84" text-anchor="start" font-size="19" font-weight="400" fill="#456273">The dots mark the eleven fixed points in increasing order. An orange box marks an extra input in that gap.</text>
+<text font-family="Arial, sans-serif" x="35" y="112" text-anchor="start" font-size="19" font-weight="400" fill="#456273">Its number gives the fixed point with the same two outputs. Only the order matters.</text>
+<text font-family="Arial, sans-serif" x="36" y="164" text-anchor="start" font-size="17" font-weight="700" fill="#456273">Case</text>
+<text font-family="Arial, sans-serif" x="222" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">1</text>
+<text font-family="Arial, sans-serif" x="294" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">2</text>
+<text font-family="Arial, sans-serif" x="366" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">3</text>
+<text font-family="Arial, sans-serif" x="438" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">4</text>
+<text font-family="Arial, sans-serif" x="510" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">5</text>
+<text font-family="Arial, sans-serif" x="582" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">6</text>
+<text font-family="Arial, sans-serif" x="654" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">7</text>
+<text font-family="Arial, sans-serif" x="726" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">8</text>
+<text font-family="Arial, sans-serif" x="798" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">9</text>
+<text font-family="Arial, sans-serif" x="870" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">10</text>
+<text font-family="Arial, sans-serif" x="942" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#456273">11</text>
+<text font-family="Arial, sans-serif" x="1035" y="164" text-anchor="middle" font-size="17" font-weight="700" fill="#456273">Extra</text>
+<rect x="28" y="173" width="1064" height="64" rx="6" fill="#f1f6f7"/>
+<text font-family="Arial, sans-serif" x="38" y="212" text-anchor="start" font-size="20" font-weight="700" fill="#132f44">A</text>
+<path d="M222 205h720" stroke="#a2bcc4" stroke-width="2"/>
+<circle cx="222" cy="205" r="5" fill="#577688"/>
+<circle cx="294" cy="205" r="5" fill="#577688"/>
+<circle cx="366" cy="205" r="5" fill="#577688"/>
+<circle cx="438" cy="205" r="5" fill="#577688"/>
+<circle cx="510" cy="205" r="5" fill="#577688"/>
+<circle cx="582" cy="205" r="8" fill="#116e65"/>
+<circle cx="654" cy="205" r="5" fill="#577688"/>
+<circle cx="726" cy="205" r="5" fill="#577688"/>
+<circle cx="798" cy="205" r="5" fill="#577688"/>
+<circle cx="870" cy="205" r="5" fill="#577688"/>
+<circle cx="942" cy="205" r="5" fill="#577688"/>
+<rect x="457" y="189" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="474" y="211" text-anchor="middle" font-size="17" font-weight="700" fill="white">6</text>
+<rect x="673" y="189" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="690" y="211" text-anchor="middle" font-size="17" font-weight="700" fill="white">6</text>
+<text font-family="Arial, sans-serif" x="1035" y="212" text-anchor="middle" font-size="21" font-weight="700" fill="#132f44">+2</text>
+<text font-family="Arial, sans-serif" x="38" y="283" text-anchor="start" font-size="20" font-weight="700" fill="#132f44">B</text>
+<path d="M222 276h720" stroke="#a2bcc4" stroke-width="2"/>
+<circle cx="222" cy="276" r="5" fill="#577688"/>
+<circle cx="294" cy="276" r="8" fill="#116e65"/>
+<circle cx="366" cy="276" r="5" fill="#577688"/>
+<circle cx="438" cy="276" r="5" fill="#577688"/>
+<circle cx="510" cy="276" r="5" fill="#577688"/>
+<circle cx="582" cy="276" r="5" fill="#577688"/>
+<circle cx="654" cy="276" r="5" fill="#577688"/>
+<circle cx="726" cy="276" r="5" fill="#577688"/>
+<circle cx="798" cy="276" r="5" fill="#577688"/>
+<circle cx="870" cy="276" r="8" fill="#116e65"/>
+<circle cx="942" cy="276" r="5" fill="#577688"/>
+<rect x="385" y="260" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="402" y="282" text-anchor="middle" font-size="17" font-weight="700" fill="white">2</text>
+<rect x="745" y="260" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="762" y="282" text-anchor="middle" font-size="17" font-weight="700" fill="white">10</text>
+<text font-family="Arial, sans-serif" x="1035" y="283" text-anchor="middle" font-size="21" font-weight="700" fill="#132f44">+2</text>
+<rect x="28" y="315" width="1064" height="64" rx="6" fill="#f1f6f7"/>
+<text font-family="Arial, sans-serif" x="38" y="354" text-anchor="start" font-size="20" font-weight="700" fill="#132f44">C</text>
+<path d="M222 347h720" stroke="#a2bcc4" stroke-width="2"/>
+<circle cx="222" cy="347" r="5" fill="#577688"/>
+<circle cx="294" cy="347" r="8" fill="#116e65"/>
+<circle cx="366" cy="347" r="5" fill="#577688"/>
+<circle cx="438" cy="347" r="8" fill="#116e65"/>
+<circle cx="510" cy="347" r="5" fill="#577688"/>
+<circle cx="582" cy="347" r="8" fill="#116e65"/>
+<circle cx="654" cy="347" r="5" fill="#577688"/>
+<circle cx="726" cy="347" r="8" fill="#116e65"/>
+<circle cx="798" cy="347" r="5" fill="#577688"/>
+<circle cx="870" cy="347" r="5" fill="#577688"/>
+<circle cx="942" cy="347" r="5" fill="#577688"/>
+<rect x="313" y="331" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="330" y="353" text-anchor="middle" font-size="17" font-weight="700" fill="white">8</text>
+<rect x="457" y="331" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="474" y="353" text-anchor="middle" font-size="17" font-weight="700" fill="white">6</text>
+<rect x="673" y="331" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="690" y="353" text-anchor="middle" font-size="17" font-weight="700" fill="white">4</text>
+<rect x="817" y="331" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="834" y="353" text-anchor="middle" font-size="17" font-weight="700" fill="white">2</text>
+<text font-family="Arial, sans-serif" x="1035" y="354" text-anchor="middle" font-size="21" font-weight="700" fill="#132f44">+4</text>
+<text font-family="Arial, sans-serif" x="38" y="425" text-anchor="start" font-size="20" font-weight="700" fill="#132f44">C reflected</text>
+<path d="M222 418h720" stroke="#a2bcc4" stroke-width="2"/>
+<circle cx="222" cy="418" r="5" fill="#577688"/>
+<circle cx="294" cy="418" r="5" fill="#577688"/>
+<circle cx="366" cy="418" r="5" fill="#577688"/>
+<circle cx="438" cy="418" r="8" fill="#116e65"/>
+<circle cx="510" cy="418" r="5" fill="#577688"/>
+<circle cx="582" cy="418" r="8" fill="#116e65"/>
+<circle cx="654" cy="418" r="5" fill="#577688"/>
+<circle cx="726" cy="418" r="8" fill="#116e65"/>
+<circle cx="798" cy="418" r="5" fill="#577688"/>
+<circle cx="870" cy="418" r="8" fill="#116e65"/>
+<circle cx="942" cy="418" r="5" fill="#577688"/>
+<rect x="313" y="402" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="330" y="424" text-anchor="middle" font-size="17" font-weight="700" fill="white">10</text>
+<rect x="457" y="402" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="474" y="424" text-anchor="middle" font-size="17" font-weight="700" fill="white">8</text>
+<rect x="673" y="402" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="690" y="424" text-anchor="middle" font-size="17" font-weight="700" fill="white">6</text>
+<rect x="817" y="402" width="34" height="32" fill="#ab4417" rx="5"/>
+<text font-family="Arial, sans-serif" x="834" y="424" text-anchor="middle" font-size="17" font-weight="700" fill="white">4</text>
+<text font-family="Arial, sans-serif" x="1035" y="425" text-anchor="middle" font-size="21" font-weight="700" fill="#132f44">+4</text>
+<text font-family="Arial, sans-serif" x="36" y="484" text-anchor="start" font-size="18" font-weight="700" fill="#116e65">Example</text>
+<text font-family="Arial, sans-serif" x="130" y="484" text-anchor="start" font-size="18" font-weight="400" fill="#132f44">In case A, an input between 4 and 5 and another between 7 and 8 both repeat the outputs at 6.</text>
+<text font-family="Arial, sans-serif" x="36" y="518" text-anchor="start" font-size="18" font-weight="400" fill="#456273">These inputs are outside the fixed set. Exchanging the maps preserves each row.</text>
+</svg>

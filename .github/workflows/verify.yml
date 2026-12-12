@@ -72,9 +72,84 @@ jobs:
           grep -Fx '#print axioms ElevenCrossing.cube_bound' Audit.lean
           grep -Fx '#print axioms ElevenCrossing.ZoneBounds.separated' Audit.lean
           grep -Fx '#print axioms ElevenCrossing.component_alternative' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Reciprocal.bound' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Reciprocal.witnesses' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.upper' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.lower' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.joint' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.row2' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.row9' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.row17' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.Repeat.swap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.Repeat.reverse' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.OuterFour.swap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.third' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.patterns' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.Repeat.off' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.four' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.two' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.stable' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.repeated' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.extra' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.extraFour' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.thirteen' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.decomposition' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.fifteen' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.injective_bound' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.next' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.apartThird' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Apart.swap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Apart.reverse' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.covers' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.orbit_meet' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.iter_same' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.mirrored_iterate' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.limit_preimages' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.no_outer_set' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.enter_span' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.middle9' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.middle17' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.swapMeet' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.swapValues' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.PairOnly.swap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.central' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.pair9' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.pair17' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.firstTwo' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.track' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.from_four' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.separate' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.from_eight' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Trap.from_right' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Trap.fall' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.displacement' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Trap.recurrence' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.from_left' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.from_two' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.from_five' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.drop' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Segment.distinct_ends' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.segment' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Track.repeated' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.endpoints' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.PairOnly.settles' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Repeated.swap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.EitherWay.swap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.walkForward' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.walkThird' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.orbit_alternative' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Repeated.no_three' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.EitherWay.no_three' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.Settles.no_three' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.no_three_at_eleven' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.thirteen_if_three' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.thirteen_if_three_witnesses' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Coincidence.repeated_if_finite_later' Audit.lean
           lake env bash verify.sh
       - name: Reproduce the enumeration and diagrams
         run: |
           python3 graphs.py
+          python3 joint_diagram.py
+          python3 agreement_diagram.py
           git diff --exit-code -- figures/
           sha256sum --check SHA256SUMS

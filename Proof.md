@@ -96,6 +96,91 @@ $$
 
 Adding the two counts gives $11+0=11$ and $127+6=133$ for the first two iterates. Both follow the same recurrence because $a_{k+2}=61a_k+66b_k=11a_{k+1}+6a_k$.
 
+## Three crossings in each direction
+
+The [reciprocal crossing theorem](Proofs/Reciprocal.lean#L214-L265) gives a way to reject a proposed construction before computing the whole fixed set.
+
+Let $X=[X_0,X_3]$ and $Y=[Y_0,Y_3]$, with $X_0<X_1<X_2<X_3$ and $Y_0<Y_1<Y_2<Y_3$. A low value of $f$ is at most $Y_0$. A high value is at least $Y_3$. The four values $f(X_i)$ must alternate low and high, in either order. The same condition applies to $g(Y_i)$ relative to $X$. Neither interval has to be the whole domain. For example, the ordered values $0,1,0,1$ for $f$ and $1,0,1,0$ for $g$ give a special case with $X=Y=[0,1]$. The two interior positions for each map may differ.
+
+### Where nine witnesses can lie
+
+On each of the three pieces of $Y$, choose four ordered points at which $g$ attains the four $X_i$ in forward or reverse order. The intermediate value theorem allows these choices even if an endpoint value overshoots. At the four points, $H$ alternates from one side of $Y$ to the other. The displacement $H(t)-t$ has a zero in each of the three intervening intervals. A selected endpoint can be a zero only at $Y_0$ or $Y_3$. This prevents any overlap at the two internal cuts. See [the counting lemma](Proofs/Reciprocal.lean#L54-L99).
+
+If there were fewer than thirteen fixed points, the [size gap](Proofs/MainResult.lean#L27-L38) would give exactly eleven. Three witnesses occur before $Y_1$ and six after it. Six occur before $Y_2$ and three after it. This places the cuts as follows.
+
+$$Y_0\le x_3<Y_1<x_6<Y_2<x_9\le Y_3.$$
+
+Commutation gives the same inequalities for $X$ by exchanging the factors.
+
+### Two gaps suffice
+
+Let $F_i$ be the closed interval between $f(x_i)$ and $f(x_{i+1})$. For every $t\in F_i$, some $s\in[x_i,x_{i+1}]$ satisfies $f(s)=t$, so $g(t)=H(s)$. The displacement sign in each gap gives the two [restrictions](Proofs/Reciprocal.lean#L149-L162)
+
+$$t\in F_4\implies g(t)\ge x_4,\qquad t\in F_7\implies g(t)\le x_8.$$
+
+**One map starts high.** Exchange factors if necessary so that $g$ starts high. Then $g(Y_1)\le x_3$ and $g(Y_2)\ge x_9$. Each of the eight rows has either $[x_3,x_6]\subseteq F_4$ or $[x_6,x_9]\subseteq F_7$. The first contradicts the restriction at $Y_1$, the second at $Y_2$.
+
+**Both maps start low.** Now $g(Y_1)\ge x_9$ and $g(Y_2)\le x_3$. Each row, possibly after exchanging factors, satisfies one of two tests.
+
+1. If $[x_6,x_9]\subseteq F_4$, then $Y_2\in F_4$, a contradiction.
+2. Otherwise $[x_4,x_6]\subseteq F_7$ and $g(x_1)>x_3$. If $Y_0\le x_1$, continuity gives $s\in[Y_0,x_1)$ with $g(s)=X_0$. Then $H(s)=f(X_0)\le Y_0\le s$. This is impossible to the left of the first fixed point. Thus $Y_0>x_1$, forcing the first three witnesses in $Y$ to have ranks at least two, three and four. This puts $Y_1$ in $F_7$, a contradiction.
+
+For example, the representative of A sends ranks 7 and 8 to 11 and 4, while its inverse sends rank 1 to 9. This gives the second test immediately. Lean [checks the alternatives](Proofs/Reciprocal.lean#L202-L210) for all eight rows. The [Python check](graphs.py) searches all ten gaps in each of the 32 combinations of row and starting directions.
+
+The result gives thirteen distinct witnesses even if the whole fixed set is infinite. We have no proof that an arbitrary pair must exhibit the required crossings.
+
+## Simultaneous preimages
+
+Let $X=\operatorname{Fix}(H)$ and let $Y$ consist of all $t\in[0,1]$ for which $f(t),g(t)\in X$. The [counting theorem](Proofs/JointCount.lean#L92) produces thirteen distinct elements of $Y$ even if $X$ is infinite.
+
+Commutation gives $X\subseteq Y$. For $t\in Y$, put $s=H(t)$. Then
+
+$$
+f(s)=H(f(t))=f(t),\qquad g(s)=H(g(t))=g(t),\qquad H(s)=H(t)=s.
+$$
+
+Thus every input in $Y$ has the two outputs of **one and the same** point of $X$. Conversely, any input sharing both outputs of a point in $X$ belongs to $Y$. See [decomposition](Proofs/JointConsequences.lean#L15). If the pair of outputs determines its input uniquely on $Y$, then $Y=X$, so [at least thirteen points are fixed](Proofs/JointConsequences.lean#L62).
+
+The [size gap](Proofs/MainResult.lean#L27-L38) leaves only the case of eleven fixed points to consider. Write them as $x_1<\cdots<x_{11}$ and put $I_j=[x_j,x_{j+1}]$.
+
+### Why the two outputs repeat together
+
+Choose an even rank $e$ and set $d=x_e$. On $I_{e-1}$ the composition satisfies $H(s)\le s$, and on $I_e$ it satisfies $H(s)\ge s$. On either of these reference intervals $I$, the only point sent to $d$ is $d$ itself.
+
+For a different interval $K=I_j$, choose one sign for each map $p\in\{f,g\}$.
+
+| Sign | Range comparison | Signed difference $D_p(t)$ |
+|---|---|---|
+| $+$ | $\max_K p\le\max_I p$ | $p(t)-p(d)$ |
+| $-$ | $\min_I p\le\min_K p$ | $p(d)-p(t)$ |
+
+In either row, if $t\in K$ and $D_p(t)\ge0$, then $p(t)$ lies between $p(d)$ and an extreme value of $p$ on $I$. Continuity gives $p(t)\in p(I)$.
+
+Now suppose $L(t)=\min(D_f(t),D_g(t))$ has opposite strict signs at the two ends of $K$. At an interior zero both differences are nonnegative and at least one vanishes. The vanishing difference and commutation give $H(t)=H(d)=d$.
+
+For each map $p$, choose $s_p\in I$ with $p(s_p)=p(t)$. Applying the other map gives $H(s_p)=H(t)=d$. Uniqueness forces both $s_f$ and $s_g$ to be $d$. This proves [the simultaneous equality](Proofs/Joint.lean#L37) at a single input in the open gap.
+
+### The interval checks
+
+The rows use the [three representatives](#the-three-cases). The last column gives the endpoint where $L$ is positive. At the other endpoint it is negative.
+
+| Case | Gap $j$ | Repeated rank $e$ | Reference $I$ | Sign for $f$ | Sign for $g$ | Positive at |
+|---|---:|---:|---|:---:|:---:|---|
+| [A](Proofs/Joint9.lean) | 4 | 6 | $I_5$ | − | − | $x_5$ |
+| A | 7 | 6 | $I_6$ | + | + | $x_7$ |
+| [B](Proofs/Joint17.lean) | 3 | 2 | $I_2$ | − | + | $x_3$ |
+| B | 8 | 10 | $I_9$ | − | + | $x_9$ |
+| [C](Proofs/Joint2.lean) | 2 | 8 | $I_7$ | + | − | $x_3$ |
+| C | 4 | 6 | $I_5$ | + | + | $x_5$ |
+| C | 7 | 4 | $I_4$ | + | + | $x_7$ |
+| C | 9 | 2 | $I_2$ | + | − | $x_9$ |
+
+In the first row the output ranks at $x_6$ are $(10,2)$. At $x_5$ they are $(9,1)$, so both signed differences are positive. At $x_4$ they are $(8,8)$, so the second difference is negative. The two comparisons of minima require more than the endpoint ranks. Look for `d511` and `d512` in [Joint9](Proofs/Joint9.lean).
+
+Exchanging the maps preserves the repeated rank. Reversing the interval sends $(j,e)$ to $(11-j,12-e)$. [JointCases](Proofs/JointCases.lean#L93) checks all eight orientations. The [diagram script](joint_diagram.py) independently computes the endpoint signs from the rank orders and prints the table. Lean establishes the range comparisons.
+
+Every row of the [diagram](figures/joint.svg) gives [two extra inputs](Proofs/JointCount.lean#L49) on opposite sides of $x_6$. All the gaps are open and contain no fixed point. If some $H^n$ with $n\ge2$ has finitely many fixed points, the earlier classification forces C. Its four disjoint gaps give [fifteen inputs in total](Proofs/JointConsequences.lean#L34). This leaves open whether any of the patterns can occur.
+
 ## Other consequences
 
 [Shape](Proofs/Shape.lean) and [Mirror](Proofs/Mirror.lean) give the exterior two-cycle in all three cases. [Twelve](Proofs/Twelve.lean) handles twelve fixed points by observing that the complement of eleven invariant crossings would be a singleton, fixed by both maps. The short [two-cycle argument](Proofs/Transient.lean) for A and B also illustrates the mechanism behind the general proof.

@@ -25,12 +25,30 @@ The capital letters A, B and C in the guide label the three possibilities in Boy
 
 The nine-crossing argument here overlaps that earlier submission. It is included to make this development self-contained with respect to the registry. The contribution under study begins with the **consequences of equality**. The classification at eleven was previously reported by Boyce.
 
+## Three crossings in each direction
+
+[Reciprocal.lean](Proofs/Reciprocal.lean) uses the existing classification, displacement signs and subdivision lemmas in this repository. It allows two different intervals, either starting direction, and values beyond the target endpoints. The eight rank orders come from the three cases recorded by Boyce. The extra restriction on the two maps is a hypothesis. The argument does not resolve Norden’s existence question.
+
+[Proposal 273911](https://github.com/lefttosolve2/open-math-agents/pull/273911) requests a separate listing for that question. It contains no proof submission. Its proposal text is offered under CC BY-SA 4.0. The Lean project retains its Apache 2.0 license.
+
+## Simultaneous preimages
+
+[The joint argument](Proofs/Joint.lean) uses the interval representation in [Bands](Proofs/Bands.lean) and the classification above. The three certificates prove one-sided range comparisons using that representation. [JointCount](Proofs/JointCount.lean) counts inputs where both images belong to the fixed set. These inputs can include points outside the fixed set. The thirteen-input theorem has no triple-crossing hypothesis.
+
+The [original illustrated note](Eleven-fixed-points-and-their-iterates.pdf) describes the earlier revision through reciprocal crossings. The [supplement](Simultaneous-preimages.pdf) covers simultaneous preimages. The verification log below covers the combined development.
+
+## Agreement orbits
+
+The [illustrated supplement](Agreement-orbits.pdf) and [proof guide](Agreement-orbits.md) explain the three-cycle test. The [entry argument](Proofs/Capture.lean) treats arbitrary fixed sets with distinct outputs at the two extreme fixed points. The [orbit alternative](Proofs/RouteResult.lean) uses Boyce’s cases and the interval comparisons from this project. The [final theorem](Proofs/ThreeCycle.lean) assumes agreement at one point of a three-cycle.
+
+[McDowell’s survey](https://topology.nipissingu.ca/tp/reprints/v34/tp34025.pdf) discusses coincidence points. The common returns studied by Hammer allow two maps to traverse a cycle in opposite directions. The three-cycle test here requires equality of their first steps.
+
 ## Research and verification
 
 Samir Kahvedzic ([@Zamirk](https://github.com/Zamirk)) used OpenAI Codex for literature searches, proof exploration, formalisation, software, figures and exposition. Automated searches generated sequences of interval comparisons. The proofs use ordinary Lean terms and a kernel-checked finite enumeration. No solver output is trusted as an axiom.
 
 Searches on 12 December 2026 covered the original question, the linked literature, related work on commuting interval maps and the registry’s submissions for MO 200568. I found no earlier proof of the specific conditional growth bound in those sources. The search cannot establish historical priority. This material has not undergone independent human peer review.
 
-The [audit](Audit.lean) checks 36 declarations. The local finite transition inequality uses propositional extensionality alone. The recurrence uses propositional extensionality and quotient soundness. The other audited results use propositional extensionality, classical choice and quotient soundness. See the [complete build and replay record](verification/lean.txt).
+The [audit](Audit.lean) checks 109 declarations. The local finite transition inequality uses propositional extensionality alone. The recurrence uses propositional extensionality and quotient soundness. The other audited results use propositional extensionality, classical choice and quotient soundness. See the [complete build and replay record](verification/lean.txt).
 
 This repository contains no claim of an eleven-point example, a proof of impossibility or an award from Left To Solve.
