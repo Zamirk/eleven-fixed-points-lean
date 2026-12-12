@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="618" viewBox="0 0 1060 618" role="img" aria-labelledby="title desc">
+<title id="title">Two possible patterns at eleven fixed points</title>
+<desc id="desc">In A and B all orbits starting where the maps agree settle on a two-cycle. In C every such orbit visits gap two and gap five. It can visit gaps four and eight between them. The next steps put it to the right and then to the left of the entire fixed set.</desc>
+<rect width="1060" height="618" fill="white" rx="14"/>
+<text x="35" y="42" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="28" fill="#142f4b">Where the two maps take an agreement point</text>
+<text x="35" y="73" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="18" fill="#415a70">If the composition fixes exactly eleven points, a common orbit must follow one of these patterns.</text>
+<rect x="27" y="95" width="1006" height="116" rx="10" fill="#eaf6f2"/>
+<text x="49" y="134" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#006b5c">A or B</text>
+<text x="49" y="167" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="18" fill="#142f4b">After a bounded wait, both maps alternate between ranks 4 and 8.</text>
+<circle cx="794" cy="152" r="28" fill="#006b5c"/>
+<text x="794" y="160" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="white">4</text>
+<circle cx="950" cy="152" r="28" fill="#006b5c"/>
+<text x="950" y="160" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="white">8</text>
+<path d="M834 145H910" fill="none" stroke="#006b5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M902 139 L910 145 L902 151" fill="none" stroke="#006b5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M910 159H834" fill="none" stroke="#006b5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M842 153 L834 159 L842 165" fill="none" stroke="#006b5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="27" y="228" width="1006" height="302" rx="10" fill="#f1f5fa"/>
+<text x="49" y="264" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#285a91">C</text>
+<text x="85" y="264" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="18" fill="#142f4b">Each visit to gap 2 starts one of two routes in the orientation shown.</text>
+<rect x="53" y="304" width="116" height="46" rx="10" fill="#285a91"/>
+<text x="111" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Gap 2</text>
+<rect x="552" y="304" width="116" height="46" rx="10" fill="#285a91"/>
+<text x="610" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Gap 5</text>
+<path d="M178 327H543" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 321 L543 327 L535 333" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="719" y="304" width="116" height="46" rx="10" fill="#a33617"/>
+<text x="777" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Right</text>
+<path d="M677 327H710" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 321 L710 327 L702 333" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="887" y="304" width="116" height="46" rx="10" fill="#006b5c"/>
+<text x="945" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Left</text>
+<path d="M844 327H878" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M870 321 L878 327 L870 333" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="53" y="387" width="116" height="46" rx="10" fill="#285a91"/>
+<text x="111" y="417" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Gap 2</text>
+<rect x="218" y="387" width="116" height="46" rx="10" fill="#754178"/>
+<text x="276" y="417" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Gap 4</text>
+<path d="M178 410H209" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M201 404 L209 410 L201 416" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="385" y="387" width="116" height="46" rx="10" fill="#754178"/>
+<text x="443" y="417" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Gap 8</text>
+<path d="M343 410H376" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M368 404 L376 410 L368 416" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="387" width="116" height="46" rx="10" fill="#285a91"/>
+<text x="610" y="417" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Gap 5</text>
+<path d="M510 410H543" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 404 L543 410 L535 416" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="719" y="387" width="116" height="46" rx="10" fill="#a33617"/>
+<text x="777" y="417" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Right</text>
+<path d="M677 410H710" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702 404 L710 410 L702 416" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="887" y="387" width="116" height="46" rx="10" fill="#006b5c"/>
+<text x="945" y="417" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="19" fill="white">Left</text>
+<path d="M844 410H878" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M870 404 L878 410 L870 416" fill="none" stroke="#415a70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="49" y="473" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="18" fill="#142f4b">From the left, the orbit can stay there for several steps before returning to gap 2.</text>
+<text x="49" y="503" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="17" fill="#415a70">Gap i lies between ranks i and i + 1. Left and Right lie strictly outside all eleven ranks.</text>
+<text x="35" y="567" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#142f4b">A return after three steps is impossible when the maps move together.</text>
+<text x="35" y="598" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="17" fill="#415a70">This restriction allows two maps to traverse the same three points in opposite directions.</text>
+</svg>

@@ -4,7 +4,7 @@
 
 Let $f$ and $g$ be commuting continuous maps of the closed unit interval into itself, with no common fixed point. Write $H=f\circ g$. **If $H$ has exactly 11 fixed points, then at least 133 points return after two steps and 1,529 after three.**
 
-[Research note · PDF](Eleven-fixed-points-and-their-iterates.pdf) · [Simultaneous preimages · PDF](Simultaneous-preimages.pdf) · [Growth theorem](Proofs/MainResult.lean) · [Proof guide](Proof.md) · [Earlier work](ATTRIBUTION.md) · [Lean audit](verification/lean.txt)
+[Research note · PDF](Eleven-fixed-points-and-their-iterates.pdf) · [Simultaneous preimages · PDF](Simultaneous-preimages.pdf) · [Agreement orbits · PDF](Agreement-orbits.pdf) · [Growth theorem](Proofs/MainResult.lean) · [Proof guide](Proof.md) · [Earlier work](ATTRIBUTION.md) · [Lean audit](verification/lean.txt)
 
 ## The question
 
@@ -62,6 +62,18 @@ For example, the two orange boxes in row A give two inputs with the same two out
 
 [Two-page supplement](Simultaneous-preimages.pdf) · [Proof and interval table](Proof.md#simultaneous-preimages) · [Consequence for injective pairs](Proofs/JointConsequences.lean#L62)
 
+## When the maps agree on a three-cycle
+
+**If $f(z)=g(z)$ and $f^3(z)=z$ at even one input in the interval, $H$ has at least thirteen distinct fixed points.** The conclusion allows an infinite fixed set.
+
+Commutation keeps the maps together after their first agreement. If there were exactly eleven fixed points, this common orbit would eventually alternate between two of them or follow one of the routes below repeatedly. Neither pattern permits a return in three steps.
+
+![Cases A and B lead to a two-cycle. In C a common orbit goes from gap 2 to gap 5, possibly through gaps 4 and 8, before crossing the entire fixed set.](figures/agreement.svg)
+
+The agreement hypothesis matters. Two maps can go around the same three points in opposite directions. In that case the composition fixes all three, and this test does not apply.
+
+[Illustrated supplement](Agreement-orbits.pdf) · [Why the routes repeat](Agreement-orbits.md) · [Lean theorem](Proofs/ThreeCycle.lean)
+
 ## Reproduce the checks
 
 Install the toolchain manager [Elan](https://github.com/leanprover/elan). In the repository root run
@@ -72,11 +84,12 @@ lake exe cache get $(sed -n 's/^import \(Mathlib.*\)/\1/p' Proofs/*.lean | sort 
 lake env bash verify.sh
 python3 graphs.py
 python3 joint_diagram.py
+python3 agreement_diagram.py
 ```
 
-Lean 4.33.1 and the Mathlib revision are pinned. The [verification script](verify.sh) builds 46 modules in a clean directory, checks the axioms of 60 named declarations and runs `leanchecker` on each module. [GitHub Actions](.github/workflows/verify.yml) repeats the checks and verifies the committed figures and checksums.
+Lean 4.33.1 and the Mathlib revision are pinned. The [verification script](verify.sh) builds 57 modules in a clean directory, checks the axioms of 109 named declarations and runs `leanchecker` on each module. [GitHub Actions](.github/workflows/verify.yml) repeats the checks and verifies the committed figures and checksums.
 
-The [Python enumeration](graphs.py) reproduces the [66 words](figures/words.csv) and [60 local transitions](figures/transitions.csv). It checks all 32 combinations of starting directions and rank orders in the crossing argument. It also cross-checks the recurrence against closed walks among twelve intervals for the first twelve iterates. The [second script](joint_diagram.py) prints the eight rows of the interval table and checks the endpoint signs. Lean checks the bounds independently of Python.
+The [Python enumeration](graphs.py) reproduces the [66 words](figures/words.csv) and [60 local transitions](figures/transitions.csv). It checks all 32 combinations of starting directions and rank orders in the crossing argument. It also cross-checks the recurrence against closed walks among twelve intervals for the first twelve iterates. The [second script](joint_diagram.py) prints the eight rows of the interval table and checks the endpoint signs. The [third script](agreement_diagram.py) checks the rank orders and possible routes for agreement points. Lean checks the bounds independently of Python.
 
 ## Authorship and scope
 

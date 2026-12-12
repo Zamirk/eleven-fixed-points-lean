@@ -1,6 +1,7 @@
 import MainResult
 import Reciprocal
 import JointConsequences
+import ThreeCycle
 
 #print axioms ElevenCrossing.baxter
 #print axioms ElevenCrossing.five
@@ -62,3 +63,52 @@ import JointConsequences
 #print axioms ElevenCrossing.Joint.decomposition
 #print axioms ElevenCrossing.Joint.fifteen
 #print axioms ElevenCrossing.Joint.injective_bound
+#print axioms ElevenCrossing.Coincidence.next
+#print axioms ElevenCrossing.Coincidence.apartThird
+#print axioms ElevenCrossing.Coincidence.Apart.swap
+#print axioms ElevenCrossing.Coincidence.Apart.reverse
+#print axioms ElevenCrossing.Coincidence.covers
+#print axioms ElevenCrossing.Coincidence.orbit_meet
+#print axioms ElevenCrossing.Coincidence.iter_same
+#print axioms ElevenCrossing.Coincidence.mirrored_iterate
+#print axioms ElevenCrossing.Coincidence.limit_preimages
+#print axioms ElevenCrossing.Coincidence.no_outer_set
+#print axioms ElevenCrossing.Coincidence.enter_span
+#print axioms ElevenCrossing.Coincidence.middle9
+#print axioms ElevenCrossing.Coincidence.middle17
+#print axioms ElevenCrossing.Coincidence.swapMeet
+#print axioms ElevenCrossing.Coincidence.swapValues
+#print axioms ElevenCrossing.Coincidence.PairOnly.swap
+#print axioms ElevenCrossing.Coincidence.central
+#print axioms ElevenCrossing.Coincidence.pair9
+#print axioms ElevenCrossing.Coincidence.pair17
+#print axioms ElevenCrossing.Coincidence.firstTwo
+#print axioms ElevenCrossing.Coincidence.track
+#print axioms ElevenCrossing.Coincidence.Track.from_four
+#print axioms ElevenCrossing.Coincidence.Track.separate
+#print axioms ElevenCrossing.Coincidence.Track.from_eight
+#print axioms ElevenCrossing.Coincidence.Trap.from_right
+#print axioms ElevenCrossing.Coincidence.Trap.fall
+#print axioms ElevenCrossing.Coincidence.displacement
+#print axioms ElevenCrossing.Coincidence.Trap.recurrence
+#print axioms ElevenCrossing.Coincidence.Track.from_left
+#print axioms ElevenCrossing.Coincidence.Track.from_two
+#print axioms ElevenCrossing.Coincidence.Track.from_five
+#print axioms ElevenCrossing.Coincidence.Track.drop
+#print axioms ElevenCrossing.Coincidence.Segment.distinct_ends
+#print axioms ElevenCrossing.Coincidence.Track.segment
+#print axioms ElevenCrossing.Coincidence.Track.repeated
+#print axioms ElevenCrossing.Coincidence.endpoints
+#print axioms ElevenCrossing.Coincidence.PairOnly.settles
+#print axioms ElevenCrossing.Coincidence.Repeated.swap
+#print axioms ElevenCrossing.Coincidence.EitherWay.swap
+#print axioms ElevenCrossing.Coincidence.walkForward
+#print axioms ElevenCrossing.Coincidence.walkThird
+#print axioms ElevenCrossing.Coincidence.orbit_alternative
+#print axioms ElevenCrossing.Coincidence.Repeated.no_three
+#print axioms ElevenCrossing.Coincidence.EitherWay.no_three
+#print axioms ElevenCrossing.Coincidence.Settles.no_three
+#print axioms ElevenCrossing.Coincidence.no_three_at_eleven
+#print axioms ElevenCrossing.Coincidence.thirteen_if_three
+#print axioms ElevenCrossing.Coincidence.thirteen_if_three_witnesses
+#print axioms ElevenCrossing.Coincidence.repeated_if_finite_later

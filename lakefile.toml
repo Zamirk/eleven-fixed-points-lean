@@ -1,6 +1,6 @@
 name = "elevenfixedpoints"
 version = "0.1.0"
-defaultTargets = ["MainResult", "Reciprocal", "JointConsequences"]
+defaultTargets = ["MainResult", "Reciprocal", "JointConsequences", "ThreeCycle"]
 
 [[require]]
 name = "mathlib"
@@ -189,4 +189,48 @@ srcDir = "Proofs"
 
 [[lean_lib]]
 name = "JointConsequences"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Agreement"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Capture"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "CoinMid9"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "CoinMid17"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "CoinTwo"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "RouteRanges"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "RouteOrder"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "CrossingOrbit"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "RouteWalk"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "RouteResult"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "ThreeCycle"
 srcDir = "Proofs"

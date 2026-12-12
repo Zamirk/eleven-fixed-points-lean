@@ -37,12 +37,18 @@ The nine-crossing argument here overlaps that earlier submission. It is included
 
 The [original illustrated note](Eleven-fixed-points-and-their-iterates.pdf) describes the earlier revision through reciprocal crossings. The [supplement](Simultaneous-preimages.pdf) covers simultaneous preimages. The verification log below covers the combined development.
 
+## Agreement orbits
+
+The [illustrated supplement](Agreement-orbits.pdf) and [proof guide](Agreement-orbits.md) explain the three-cycle test. The [entry argument](Proofs/Capture.lean) treats arbitrary fixed sets with distinct outputs at the two extreme fixed points. The [orbit alternative](Proofs/RouteResult.lean) uses Boyce’s cases and the interval comparisons from this project. The [final theorem](Proofs/ThreeCycle.lean) assumes agreement at one point of a three-cycle.
+
+[McDowell’s survey](https://topology.nipissingu.ca/tp/reprints/v34/tp34025.pdf) discusses coincidence points. The common returns studied by Hammer allow two maps to traverse a cycle in opposite directions. The three-cycle test here requires equality of their first steps.
+
 ## Research and verification
 
 Samir Kahvedzic ([@Zamirk](https://github.com/Zamirk)) used OpenAI Codex for literature searches, proof exploration, formalisation, software, figures and exposition. Automated searches generated sequences of interval comparisons. The proofs use ordinary Lean terms and a kernel-checked finite enumeration. No solver output is trusted as an axiom.
 
 Searches on 12 December 2026 covered the original question, the linked literature, related work on commuting interval maps and the registry’s submissions for MO 200568. I found no earlier proof of the specific conditional growth bound in those sources. The search cannot establish historical priority. This material has not undergone independent human peer review.
 
-The [audit](Audit.lean) checks 60 declarations. The local finite transition inequality uses propositional extensionality alone. The recurrence uses propositional extensionality and quotient soundness. The other audited results use propositional extensionality, classical choice and quotient soundness. See the [complete build and replay record](verification/lean.txt).
+The [audit](Audit.lean) checks 109 declarations. The local finite transition inequality uses propositional extensionality alone. The recurrence uses propositional extensionality and quotient soundness. The other audited results use propositional extensionality, classical choice and quotient soundness. See the [complete build and replay record](verification/lean.txt).
 
 This repository contains no claim of an eleven-point example, a proof of impossibility or an award from Left To Solve.

@@ -59,6 +59,55 @@ Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c
 'ElevenCrossing.Joint.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.Joint.fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.Joint.injective_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.apartThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Apart.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Apart.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.orbit_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.iter_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.mirrored_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.limit_preimages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.no_outer_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.enter_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.middle9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.middle17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.swapMeet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.swapValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.PairOnly.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.pair9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.pair17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.firstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.from_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.from_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Trap.from_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Trap.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Trap.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.from_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.from_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.from_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Segment.distinct_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Track.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.PairOnly.settles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Repeated.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.EitherWay.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.walkForward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.walkThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.orbit_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Repeated.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.EitherWay.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.Settles.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.no_three_at_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.thirteen_if_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.thirteen_if_three_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Coincidence.repeated_if_finite_later' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying Base
 replaying Problem
 replaying Reduction
@@ -105,4 +154,15 @@ replaying Joint17
 replaying JointCases
 replaying JointCount
 replaying JointConsequences
+replaying Agreement
+replaying Capture
+replaying CoinMid9
+replaying CoinMid17
+replaying CoinTwo
+replaying RouteRanges
+replaying RouteOrder
+replaying CrossingOrbit
+replaying RouteWalk
+replaying RouteResult
+replaying ThreeCycle
 Kernel replay completed.
