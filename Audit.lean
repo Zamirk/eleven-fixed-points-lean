@@ -1,4 +1,5 @@
 import MainResult
+import Reciprocal
 
 #print axioms ElevenCrossing.baxter
 #print axioms ElevenCrossing.five
@@ -36,3 +37,5 @@ import MainResult
 #print axioms ElevenCrossing.cube_bound
 #print axioms ElevenCrossing.ZoneBounds.separated
 #print axioms ElevenCrossing.component_alternative
+#print axioms ElevenCrossing.Reciprocal.bound
+#print axioms ElevenCrossing.Reciprocal.witnesses

@@ -35,6 +35,8 @@ Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c
 'ElevenCrossing.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.ZoneBounds.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.component_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Reciprocal.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Reciprocal.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying Base
 replaying Problem
 replaying Reduction
@@ -73,4 +75,5 @@ replaying Orbit12
 replaying Orbit17
 replaying Classification
 replaying MainResult
+replaying Reciprocal
 Kernel replay completed.

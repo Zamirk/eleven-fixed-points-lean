@@ -1,6 +1,6 @@
 name = "elevenfixedpoints"
 version = "0.1.0"
-defaultTargets = ["MainResult"]
+defaultTargets = ["MainResult", "Reciprocal"]
 
 [[require]]
 name = "mathlib"
@@ -157,4 +157,8 @@ srcDir = "Proofs"
 
 [[lean_lib]]
 name = "MainResult"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Reciprocal"
 srcDir = "Proofs"

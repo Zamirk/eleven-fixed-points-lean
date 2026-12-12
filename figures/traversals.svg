@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480" role="img" aria-labelledby="title description">
+<title id="title">Three crossings in each direction</title>
+<desc id="description">Schematic only. The shaded band in each panel represents the other interval.</desc>
+<rect width="1120" height="480" fill="#ffffff"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#142f41">Three crossings in each direction</text>
+<text x="38" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">Schematic only. The shaded band in each panel represents the other interval.</text>
+<text x="42" y="115" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">f crosses Y three times</text>
+<rect x="106" y="159" width="412" height="92" rx="0" fill="#e0f3ee"/>
+<text x="96" y="165" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486276">high</text>
+<path d="M106,159 L518,159" stroke="#006c60" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="96" y="257" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486276">low</text>
+<path d="M106,251 L518,251" stroke="#006c60" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="106" cy="265" r="6" fill="#006c60"/>
+<text x="106" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#142f41">X0</text>
+<path d="M106,265 L231,141" stroke="#006c60" stroke-width="3.5"/>
+<circle cx="231" cy="141" r="6" fill="#006c60"/>
+<text x="231" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#142f41">X1</text>
+<path d="M231,141 L408,278" stroke="#006c60" stroke-width="3.5"/>
+<circle cx="408" cy="278" r="6" fill="#006c60"/>
+<text x="408" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#142f41">X2</text>
+<path d="M408,278 L518,137" stroke="#006c60" stroke-width="3.5"/>
+<circle cx="518" cy="137" r="6" fill="#006c60"/>
+<text x="518" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#142f41">X3</text>
+<text x="590" y="115" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#28599b">g crosses X three times</text>
+<rect x="654" y="159" width="412" height="92" rx="0" fill="#e8f0fa"/>
+<text x="644" y="165" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486276">high</text>
+<path d="M654,159 L1066,159" stroke="#28599b" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="644" y="257" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486276">low</text>
+<path d="M654,251 L1066,251" stroke="#28599b" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="654" cy="139" r="6" fill="#28599b"/>
+<text x="654" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#142f41">Y0</text>
+<path d="M654,139 L779,274" stroke="#28599b" stroke-width="3.5"/>
+<circle cx="779" cy="274" r="6" fill="#28599b"/>
+<text x="779" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#142f41">Y1</text>
+<path d="M779,274 L956,141" stroke="#28599b" stroke-width="3.5"/>
+<circle cx="956" cy="141" r="6" fill="#28599b"/>
+<text x="956" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#142f41">Y2</text>
+<path d="M956,141 L1066,265" stroke="#28599b" stroke-width="3.5"/>
+<circle cx="1066" cy="265" r="6" fill="#28599b"/>
+<text x="1066" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#142f41">Y3</text>
+<path d="M40,335 L1080,335" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="40" y="370" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#142f41">Fixed points forced by the theorem</text>
+<path d="M56,411 L391,411" stroke="#cbdbdf" stroke-width="3"/>
+<path d="M56,400 L56,422" stroke="#486276" stroke-width="2"/>
+<circle cx="139.75" cy="411" r="7.5" fill="#006c60"/>
+<circle cx="223.5" cy="411" r="7.5" fill="#006c60"/>
+<circle cx="307.25" cy="411" r="7.5" fill="#006c60"/>
+<text x="223.5" y="454" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006c60">at least 3</text>
+<path d="M391,411 L726,411" stroke="#cbdbdf" stroke-width="3"/>
+<path d="M391,400 L391,422" stroke="#486276" stroke-width="2"/>
+<circle cx="474.75" cy="411" r="7.5" fill="#28599b"/>
+<circle cx="558.5" cy="411" r="7.5" fill="#28599b"/>
+<circle cx="642.25" cy="411" r="7.5" fill="#28599b"/>
+<text x="558.5" y="454" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#28599b">at least 3</text>
+<path d="M726,411 L1061,411" stroke="#cbdbdf" stroke-width="3"/>
+<path d="M726,400 L726,422" stroke="#486276" stroke-width="2"/>
+<circle cx="809.75" cy="411" r="7.5" fill="#006c60"/>
+<circle cx="893.5" cy="411" r="7.5" fill="#006c60"/>
+<circle cx="977.25" cy="411" r="7.5" fill="#006c60"/>
+<text x="893.5" y="454" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006c60">at least 3</text>
+<path d="M1061,400 L1061,422" stroke="#486276" stroke-width="2"/>
+<text x="1078" y="370" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">At least 9 inside Y and at least 13 on the full unit interval.</text>
+</svg>
