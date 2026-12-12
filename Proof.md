@@ -55,6 +55,18 @@ Four of the [60 allowed transitions](figures/transitions.csv) make this strict. 
 
 Suppose that the set of points of this least period in $[u,v]$ is finite. Both $H$ and $f$ permute it. Summing the inequality over the set cancels the $P$ terms by $H$ and the $W$ terms by $f$. One strict term makes equality impossible. See [Potential](Proofs/Potential.lean) for the finite sum and [AllPeriods](Proofs/AllPeriods.lean) for its application.
 
+### Why the points lie in separate components
+
+An interval of fixed points could account for infinitely many returns in a single connected component. [Components](Proofs/Components.lean) proves a stronger statement. From the point $t$ in the strict transition we get $t,f(t),f^2(t),\ldots$. Every one of these has least period $n$ under $H$. Between any two is a point that fails to return after $n$ steps.
+
+![A point that does not return separates each pair of selected periodic points](figures/separated.svg)
+
+Here is the argument. Write $E=\operatorname{Fix}(H^n)$. Sum $W$ around one $H$-orbit to get a score $S$. The penalty terms cancel around the orbit, so $S(f(s))\ge S(s)$. At $s=t$ the inequality is strict. Thus $S(f^k(t))>S(t)$ whenever $k>0$.
+
+An interval in $E$ containing $t$ cannot reach a marked point. If it did, it would include $x_4$ or $x_5$. Since $H(t)\ge x_7$, some point below $x_6$ in the interval would map to $x_6$ and remain there. No image of the interval under any iterate of $H$ can reach a marked point either, since a periodic point that ever hits a fixed point is itself fixed.
+
+So both endpoints of any such interval follow the same regions under $H$ and have equal scores. This excludes an interval from $t$ to $f^k(t)$ inside $E$. On $E$, the continuous map $H^{n-1}\circ g$ inverts $f$. Applying it $i$ times rules out an interval joining $f^i(t)$ and $f^j(t)$ for $i<j$. These are the [explicit witnesses](Proofs/Components.lean#L15-L21) used in the [component alternative](Proofs/MainResult.lean#L144-L153).
+
 ## Case C
 
 Here $H$ attains values alternately above and below a common target on twelve ordered points. The resulting eleven intervals have disjoint interiors, and each covers their union. This is the precise meaning of a horseshoe in this repository.

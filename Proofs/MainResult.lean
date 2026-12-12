@@ -62,7 +62,7 @@ theorem finite_iterate_rigidity (card : (fixComp f g).ncard = 11)
     {n : ℕ} (hn : 2 ≤ n) (finite : {t | t ∈ J ∧ (f ∘ g)^[n] t = t}.Finite) :
     Horseshoe (f ∘ g) 11 ∧ ∃ x w, Config f g x ∧ Realizes f g x w ∧ w ∈ thirdClass := by
   obtain ⟨x, w, c, _, r, _, _, con, _⟩ := eleven_classification cf cg mf mg comm nc card
-  rcases con with ⟨hw,hs,_⟩ | ⟨_,inf⟩
+  rcases con with ⟨hw,hs,_⟩ | ⟨_,inf,_⟩
   · exact ⟨hs,x,w,c,r,hw⟩
   · exact (inf n hn (finite.subset fun _ ht => ⟨ht.1,ht.2.1⟩)).elim
 
@@ -70,7 +70,7 @@ theorem finite_iterate_rigidity (card : (fixComp f g).ncard = 11)
 theorem period_alternative (card : (fixComp f g).ncard = 11) :
     Horseshoe (f ∘ g) 11 ∨ Abundant (f ∘ g) := by
   obtain ⟨_, _, _, _, _, _, _, con, _⟩ := eleven_classification cf cg mf mg comm nc card
-  exact con.imp (fun e => e.2.1) And.right
+  exact con.imp (fun e => e.2.1) (fun e => e.2.1)
 
 /-- If H has exactly eleven fixed points, H^n has at least 11^n for
 every positive n. No finiteness hypothesis on later iterates is needed. -/
@@ -97,7 +97,7 @@ theorem strengthened_bound (card : (fixComp f g).ncard = 11) (n : ℕ) (hn : 0 <
     ∃ S : Finset ℝ, S.card = guarantee n ∧
       ∀ t ∈ S, t ∈ J ∧ (f ∘ g)^[n] t = t := by
   obtain ⟨_, _, _, _, _, _, _, con, _⟩ := eleven_classification cf cg mf mg comm nc card
-  rcases con with ⟨_, _, count⟩ | ⟨_, inf⟩
+  rcases con with ⟨_, _, count⟩ | ⟨_, inf, _⟩
   · exact count n
   by_cases he : n = 1
   · subst n
@@ -140,5 +140,16 @@ theorem endpoint_bound (finite : (fixComp f g).Finite)
     · exact ((outer 0 ⟨le_rfl, zero_le_one⟩ l).1.not_ge ha.1).elim
     · exact ((outer 1 ⟨zero_le_one, le_rfl⟩ r).2.not_ge hb.2).elim
   · exact h
+
+/-- If any later fixed set has only finitely many components, the order
+must come from the third class. The second alternative explicitly separates
+the witnesses by points that do not return on the given iterate. -/
+theorem component_alternative (card : (fixComp f g).ncard = 11) :
+    (Horseshoe (f ∘ g) 11 ∧ ∃ x w, Config f g x ∧ Realizes f g x w ∧ w ∈ thirdClass) ∨
+    SeparatedReturns (f ∘ g) := by
+  obtain ⟨x, w, c, _, r, _, _, con, _⟩ := eleven_classification cf cg mf mg comm nc card
+  rcases con with ⟨hw,hs,_⟩ | ⟨_,_,apart⟩
+  · exact Or.inl ⟨hs,x,w,c,r,hw⟩
+  · exact Or.inr apart
 
 end ElevenCrossing

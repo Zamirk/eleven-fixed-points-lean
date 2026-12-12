@@ -70,6 +70,8 @@ jobs:
           grep -Fx '#print axioms ElevenCrossing.guarantee_lower' Audit.lean
           grep -Fx '#print axioms ElevenCrossing.strengthened_bound' Audit.lean
           grep -Fx '#print axioms ElevenCrossing.cube_bound' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.ZoneBounds.separated' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.component_alternative' Audit.lean
           lake env bash verify.sh
       - name: Reproduce the enumeration and diagrams
         run: |

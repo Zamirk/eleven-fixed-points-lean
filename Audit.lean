@@ -34,3 +34,5 @@ import MainResult
 #print axioms ElevenCrossing.guarantee_lower
 #print axioms ElevenCrossing.strengthened_bound
 #print axioms ElevenCrossing.cube_bound
+#print axioms ElevenCrossing.ZoneBounds.separated
+#print axioms ElevenCrossing.component_alternative

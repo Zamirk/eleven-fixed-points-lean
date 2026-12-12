@@ -33,6 +33,8 @@ Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c
 'ElevenCrossing.guarantee_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.strengthened_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.ZoneBounds.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.component_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying Base
 replaying Problem
 replaying Reduction
@@ -60,6 +62,7 @@ replaying Itinerary
 replaying Potential
 replaying Zones
 replaying AllPeriods
+replaying Components
 replaying Eleven
 replaying Twelve
 replaying Orders

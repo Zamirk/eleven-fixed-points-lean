@@ -30,10 +30,10 @@ The two functions permute the eleven fixed points in inverse orders. Lean checks
 
 | Case | What any example would force | Proof |
 |---|---|---|
-| A and B | Infinitely many points of each **least period** $n\ge 2$ | [Five regions and a finite sum](Proofs/AllPeriods.lean) |
+| A and B | For each $n\ge2$, infinitely many points of least period $n$ in different connected components of the fixed set of $H^n$ | [Five regions](Proofs/AllPeriods.lean) and [separation](Proofs/Components.lean) |
 | C | Eleven intervals covering their union, with six also covering an extra interval | [Extra crossing](Proofs/Additional.lean) and [counting returns](Proofs/TwoTargets.lean) |
 
-In particular, if even one later iterate has only finitely many fixed points, [only C remains possible](Proofs/MainResult.lean#L61-L67).
+In particular, if the fixed set of even one later iterate is a finite union of intervals and individual points, [only C remains possible](Proofs/MainResult.lean#L144-L153).
 
 Two more consequences hold for the original question.
 
@@ -51,7 +51,7 @@ lake env bash verify.sh
 python3 graphs.py
 ```
 
-Lean 4.33.1 and the Mathlib revision are pinned. The [verification script](verify.sh) builds 37 modules in a clean directory, checks the axioms of 34 named declarations and runs `leanchecker` on each module. [GitHub Actions](.github/workflows/verify.yml) repeats the checks and verifies the committed figures and checksums.
+Lean 4.33.1 and the Mathlib revision are pinned. The [verification script](verify.sh) builds 38 modules in a clean directory, checks the axioms of 36 named declarations and runs `leanchecker` on each module. [GitHub Actions](.github/workflows/verify.yml) repeats the checks and verifies the committed figures and checksums.
 
 [The independent Python enumeration](graphs.py) reproduces the [66 words](figures/words.csv) and [60 local transitions](figures/transitions.csv). It also cross-checks the recurrence against closed walks among twelve intervals for the first twelve iterates. Lean checks the bounds independently of Python.
 

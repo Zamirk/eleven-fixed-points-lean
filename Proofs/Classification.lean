@@ -1,5 +1,5 @@
 import Eleven
-import AllPeriods
+import Components
 import Mirror
 import Exclude68
 import Exclude1018
@@ -39,11 +39,11 @@ def thirdClass : List (List ℕ) :=
    [11, 10, 1, 2, 9, 8, 3, 4, 7, 6, 5],
    [11, 10, 7, 6, 3, 2, 1, 4, 5, 8, 9]]
 
-/-- Cases one and two force infinitely many points of every least period above one. Case three
-forces eleven covering intervals and the stronger two-target count. -/
+/-- In A and B the periodic witnesses lie in distinct components of each later fixed set.
+Case C forces eleven covering intervals and the stronger two-target count. -/
 def Constraint (f g : ℝ → ℝ) (w : List ℕ) : Prop :=
   (w ∈ thirdClass ∧ Horseshoe (f ∘ g) 11 ∧ Growth (f ∘ g)) ∨
-    (w ∉ thirdClass ∧ Abundant (f ∘ g))
+    (w ∉ thirdClass ∧ Abundant (f ∘ g) ∧ SeparatedReturns (f ∘ g))
 
 set_option maxHeartbeats 3000000
 set_option maxRecDepth 8000
@@ -471,7 +471,8 @@ private theorem check_7658BA94123 : Check [7, 6, 5, 8, 11, 10, 9, 4, 1, 2, 3] :=
   refine ⟨by decide, d.1, ?_⟩
   obtain ⟨u,v,hv,z⟩ := d.2
   have inf := z.abundant c hv
-  exact Or.inr ⟨by decide, inf.swap c.swap⟩
+  have apart := z.separated c hv
+  exact Or.inr ⟨by decide, inf.swap c.swap, apart.swap c.swap⟩
 
 private theorem check_5678BA94123 : Check [5, 6, 7, 8, 11, 10, 9, 4, 1, 2, 3] := by
   intro f g x c thin r
@@ -554,7 +555,8 @@ private theorem check_56789AB4123 : Check [5, 6, 7, 8, 9, 10, 11, 4, 1, 2, 3] :=
   refine ⟨by decide, d.1, ?_⟩
   obtain ⟨u,v,hv,z⟩ := d.2
   have inf := z.abundant c hv
-  exact Or.inr ⟨by decide, inf.swap c.swap⟩
+  have apart := z.separated c hv
+  exact Or.inr ⟨by decide, inf.swap c.swap, apart.swap c.swap⟩
 
 private theorem check_BA127896543 : Check [11, 10, 1, 2, 7, 8, 9, 6, 5, 4, 3] := by
   intro f g x c _thin r
@@ -733,7 +735,8 @@ private theorem check_9AB83214765 : Check [9, 10, 11, 8, 3, 2, 1, 4, 7, 6, 5] :=
   refine ⟨by decide, d.1.swap c.swap, ?_⟩
   obtain ⟨u,v,hv,z⟩ := d.2
   have inf := z.abundant c.swap hv
-  exact Or.inr ⟨by decide, inf⟩
+  have apart := z.separated c.swap hv
+  exact Or.inr ⟨by decide, inf, apart⟩
 
 private theorem check_BA981234765 : Check [11, 10, 9, 8, 1, 2, 3, 4, 7, 6, 5] := by
   intro f g x c thin r
@@ -961,7 +964,8 @@ private theorem check_9AB81234567 : Check [9, 10, 11, 8, 1, 2, 3, 4, 5, 6, 7] :=
   refine ⟨by decide, d.1.swap c.swap, ?_⟩
   obtain ⟨u,v,hv,z⟩ := d.2
   have inf := z.abundant c.swap hv
-  exact Or.inr ⟨by decide, inf⟩
+  have apart := z.separated c.swap hv
+  exact Or.inr ⟨by decide, inf, apart⟩
 
 private theorem check_BA129834567 : Check [11, 10, 1, 2, 9, 8, 3, 4, 5, 6, 7] := by
   intro f g x c _thin r

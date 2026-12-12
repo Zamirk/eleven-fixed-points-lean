@@ -31,6 +31,6 @@ Samir Kahvedzic ([@Zamirk](https://github.com/Zamirk)) used OpenAI Codex for lit
 
 Searches on 12 December 2026 covered the original question, the linked literature, related work on commuting interval maps and the registry’s submissions for MO 200568. I found no earlier proof of the specific conditional growth bound in those sources. The search cannot establish historical priority. This material has not undergone independent human peer review.
 
-The [audit](Audit.lean) checks 34 declarations. The local finite transition inequality uses propositional extensionality alone. The recurrence uses propositional extensionality and quotient soundness. The other audited results use propositional extensionality, classical choice and quotient soundness. See the [complete build and replay record](verification/lean.txt).
+The [audit](Audit.lean) checks 36 declarations. The local finite transition inequality uses propositional extensionality alone. The recurrence uses propositional extensionality and quotient soundness. The other audited results use propositional extensionality, classical choice and quotient soundness. See the [complete build and replay record](verification/lean.txt).
 
 This repository contains no claim of an eleven-point example, a proof of impossibility or an award from Left To Solve.

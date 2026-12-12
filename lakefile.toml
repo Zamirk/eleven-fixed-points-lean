@@ -116,6 +116,10 @@ name = "AllPeriods"
 srcDir = "Proofs"
 
 [[lean_lib]]
+name = "Components"
+srcDir = "Proofs"
+
+[[lean_lib]]
 name = "Eleven"
 srcDir = "Proofs"
 

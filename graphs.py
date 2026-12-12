@@ -233,10 +233,32 @@ def crossing():
     fig.save("covering")
 
 
+def separated():
+    fig = Figure(238, "A gap between every pair of witnesses",
+                 "The selected points appear in spatial order. The spacing is schematic.")
+    fig.line(62, 132, 1058, 132, SLATE, 2)
+    for x in (62, 1058):
+        fig.line(x, 123, x, 141, SLATE, 2)
+    def gap(x, y):
+        fig.rect(x - 11, y - 11, 22, 22, "#ffffff")
+        fig.line(x - 7, y - 7, x + 7, y + 7, AMBER, 3.8)
+        fig.line(x - 7, y + 7, x + 7, y - 7, AMBER, 3.8)
+    for x in (129, 301, 530, 753, 911, 1018):
+        fig.dot(x, 132, 9.5, TEAL)
+    for x in (221, 404, 597, 854, 952):
+        gap(x, 132)
+    fig.dot(115, 199, 9.5, TEAL)
+    fig.text(139, 206, "Chosen point of least period n", 21, INK)
+    gap(553, 199)
+    fig.text(577, 206, "Point that does not return after n steps", 21, INK)
+    fig.save("separated")
+
+
 if __name__ == "__main__":
     growth()
     patterns()
     matrices()
     crossing()
+    separated()
     print("66 words, 21 classes, 8 surviving words in 3 classes")
     print(f"{len(allowed)} allowed transitions, {sum(gain(*t) > 0 for t in allowed)} strict")

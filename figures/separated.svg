@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="238" viewBox="0 0 1120 238" role="img" aria-labelledby="title description">
+<title id="title">A gap between every pair of witnesses</title>
+<desc id="description">The selected points appear in spatial order. The spacing is schematic.</desc>
+<rect width="1120" height="238" fill="#ffffff"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#142f41">A gap between every pair of witnesses</text>
+<text x="38" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">The selected points appear in spatial order. The spacing is schematic.</text>
+<path d="M62,132 L1058,132" stroke="#486276" stroke-width="2"/>
+<path d="M62,123 L62,141" stroke="#486276" stroke-width="2"/>
+<path d="M1058,123 L1058,141" stroke="#486276" stroke-width="2"/>
+<circle cx="129" cy="132" r="9.5" fill="#006c60"/>
+<circle cx="301" cy="132" r="9.5" fill="#006c60"/>
+<circle cx="530" cy="132" r="9.5" fill="#006c60"/>
+<circle cx="753" cy="132" r="9.5" fill="#006c60"/>
+<circle cx="911" cy="132" r="9.5" fill="#006c60"/>
+<circle cx="1018" cy="132" r="9.5" fill="#006c60"/>
+<rect x="210" y="121" width="22" height="22" rx="0" fill="#ffffff"/>
+<path d="M214,125 L228,139" stroke="#a54516" stroke-width="3.8"/>
+<path d="M214,139 L228,125" stroke="#a54516" stroke-width="3.8"/>
+<rect x="393" y="121" width="22" height="22" rx="0" fill="#ffffff"/>
+<path d="M397,125 L411,139" stroke="#a54516" stroke-width="3.8"/>
+<path d="M397,139 L411,125" stroke="#a54516" stroke-width="3.8"/>
+<rect x="586" y="121" width="22" height="22" rx="0" fill="#ffffff"/>
+<path d="M590,125 L604,139" stroke="#a54516" stroke-width="3.8"/>
+<path d="M590,139 L604,125" stroke="#a54516" stroke-width="3.8"/>
+<rect x="843" y="121" width="22" height="22" rx="0" fill="#ffffff"/>
+<path d="M847,125 L861,139" stroke="#a54516" stroke-width="3.8"/>
+<path d="M847,139 L861,125" stroke="#a54516" stroke-width="3.8"/>
+<rect x="941" y="121" width="22" height="22" rx="0" fill="#ffffff"/>
+<path d="M945,125 L959,139" stroke="#a54516" stroke-width="3.8"/>
+<path d="M945,139 L959,125" stroke="#a54516" stroke-width="3.8"/>
+<circle cx="115" cy="199" r="9.5" fill="#006c60"/>
+<text x="139" y="206" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#142f41">Chosen point of least period n</text>
+<rect x="542" y="188" width="22" height="22" rx="0" fill="#ffffff"/>
+<path d="M546,192 L560,206" stroke="#a54516" stroke-width="3.8"/>
+<path d="M546,206 L560,192" stroke="#a54516" stroke-width="3.8"/>
+<text x="577" y="206" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#142f41">Point that does not return after n steps</text>
+</svg>
