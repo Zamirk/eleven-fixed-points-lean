@@ -1,0 +1,389 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="582" viewBox="0 0 1120 582" role="img" aria-labelledby="title description">
+<title id="title">The 21 symmetry classes</title>
+<desc id="description">Each panel shows the rank of f(xᵢ) at positions 1 to 11. Only the three labelled panels survive the exclusions.</desc>
+<rect width="1120" height="582" fill="#ffffff"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#142f41">The 21 symmetry classes</text>
+<text x="38" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">Each panel shows the rank of f(xᵢ) at positions 1 to 11. Only the three labelled panels survive the exclusions.</text>
+<rect x="33" y="96" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="43" y="117" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">00</text>
+<path d="M49,193 L159,193" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,158 L159,158" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,123 L159,123" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,193 L159,123" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="49" cy="179" r="3.8" fill="#567184"/>
+<circle cx="60" cy="172" r="3.8" fill="#567184"/>
+<circle cx="71" cy="165" r="3.8" fill="#567184"/>
+<circle cx="82" cy="158" r="3.8" fill="#567184"/>
+<circle cx="93" cy="151" r="3.8" fill="#567184"/>
+<circle cx="104" cy="144" r="3.8" fill="#567184"/>
+<circle cx="115" cy="137" r="3.8" fill="#567184"/>
+<circle cx="126" cy="130" r="3.8" fill="#567184"/>
+<circle cx="137" cy="123" r="3.8" fill="#567184"/>
+<circle cx="148" cy="186" r="3.8" fill="#567184"/>
+<circle cx="159" cy="193" r="3.8" fill="#567184"/>
+<text x="104" y="217" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">3456789AB21</text>
+<rect x="184" y="96" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="194" y="117" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">01</text>
+<path d="M200,193 L310,193" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,158 L310,158" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,123 L310,123" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,193 L310,123" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="200" cy="179" r="3.8" fill="#567184"/>
+<circle cx="211" cy="172" r="3.8" fill="#567184"/>
+<circle cx="222" cy="151" r="3.8" fill="#567184"/>
+<circle cx="233" cy="144" r="3.8" fill="#567184"/>
+<circle cx="244" cy="137" r="3.8" fill="#567184"/>
+<circle cx="255" cy="130" r="3.8" fill="#567184"/>
+<circle cx="266" cy="123" r="3.8" fill="#567184"/>
+<circle cx="277" cy="158" r="3.8" fill="#567184"/>
+<circle cx="288" cy="165" r="3.8" fill="#567184"/>
+<circle cx="299" cy="186" r="3.8" fill="#567184"/>
+<circle cx="310" cy="193" r="3.8" fill="#567184"/>
+<text x="255" y="217" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">34789AB6521</text>
+<rect x="335" y="96" width="143" height="133" rx="7" fill="#e0f3ee"/>
+<text x="345" y="117" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#006c60">02</text>
+<text x="467" y="117" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#006c60">Case C</text>
+<path d="M351,193 L461,193" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,158 L461,158" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,123 L461,123" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,193 L461,123" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="351" cy="179" r="3.8" fill="#006c60"/>
+<circle cx="362" cy="172" r="3.8" fill="#006c60"/>
+<circle cx="373" cy="151" r="3.8" fill="#006c60"/>
+<circle cx="384" cy="144" r="3.8" fill="#006c60"/>
+<circle cx="395" cy="123" r="3.8" fill="#006c60"/>
+<circle cx="406" cy="130" r="3.8" fill="#006c60"/>
+<circle cx="417" cy="137" r="3.8" fill="#006c60"/>
+<circle cx="428" cy="158" r="3.8" fill="#006c60"/>
+<circle cx="439" cy="165" r="3.8" fill="#006c60"/>
+<circle cx="450" cy="186" r="3.8" fill="#006c60"/>
+<circle cx="461" cy="193" r="3.8" fill="#006c60"/>
+<text x="406" y="217" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#006c60">3478BA96521</text>
+<rect x="486" y="96" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="496" y="117" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">03</text>
+<path d="M502,193 L612,193" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,158 L612,158" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,123 L612,123" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,193 L612,123" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="502" cy="179" r="3.8" fill="#567184"/>
+<circle cx="513" cy="172" r="3.8" fill="#567184"/>
+<circle cx="524" cy="137" r="3.8" fill="#567184"/>
+<circle cx="535" cy="144" r="3.8" fill="#567184"/>
+<circle cx="546" cy="151" r="3.8" fill="#567184"/>
+<circle cx="557" cy="130" r="3.8" fill="#567184"/>
+<circle cx="568" cy="123" r="3.8" fill="#567184"/>
+<circle cx="579" cy="158" r="3.8" fill="#567184"/>
+<circle cx="590" cy="165" r="3.8" fill="#567184"/>
+<circle cx="601" cy="186" r="3.8" fill="#567184"/>
+<circle cx="612" cy="193" r="3.8" fill="#567184"/>
+<text x="557" y="217" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">34987AB6521</text>
+<rect x="637" y="96" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="647" y="117" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">04</text>
+<path d="M653,193 L763,193" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,158 L763,158" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,123 L763,123" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,193 L763,123" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="653" cy="179" r="3.8" fill="#567184"/>
+<circle cx="664" cy="172" r="3.8" fill="#567184"/>
+<circle cx="675" cy="137" r="3.8" fill="#567184"/>
+<circle cx="686" cy="130" r="3.8" fill="#567184"/>
+<circle cx="697" cy="123" r="3.8" fill="#567184"/>
+<circle cx="708" cy="144" r="3.8" fill="#567184"/>
+<circle cx="719" cy="165" r="3.8" fill="#567184"/>
+<circle cx="730" cy="186" r="3.8" fill="#567184"/>
+<circle cx="741" cy="193" r="3.8" fill="#567184"/>
+<circle cx="752" cy="158" r="3.8" fill="#567184"/>
+<circle cx="763" cy="151" r="3.8" fill="#567184"/>
+<text x="708" y="217" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">349AB852167</text>
+<rect x="788" y="96" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="798" y="117" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">05</text>
+<path d="M804,193 L914,193" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,158 L914,158" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,123 L914,123" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,193 L914,123" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="804" cy="179" r="3.8" fill="#567184"/>
+<circle cx="815" cy="172" r="3.8" fill="#567184"/>
+<circle cx="826" cy="137" r="3.8" fill="#567184"/>
+<circle cx="837" cy="130" r="3.8" fill="#567184"/>
+<circle cx="848" cy="123" r="3.8" fill="#567184"/>
+<circle cx="859" cy="144" r="3.8" fill="#567184"/>
+<circle cx="870" cy="165" r="3.8" fill="#567184"/>
+<circle cx="881" cy="158" r="3.8" fill="#567184"/>
+<circle cx="892" cy="151" r="3.8" fill="#567184"/>
+<circle cx="903" cy="186" r="3.8" fill="#567184"/>
+<circle cx="914" cy="193" r="3.8" fill="#567184"/>
+<text x="859" y="217" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">349AB856721</text>
+<rect x="939" y="96" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="949" y="117" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">06</text>
+<path d="M955,193 L1065,193" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,158 L1065,158" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,123 L1065,123" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,193 L1065,123" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="955" cy="179" r="3.8" fill="#567184"/>
+<circle cx="966" cy="172" r="3.8" fill="#567184"/>
+<circle cx="977" cy="123" r="3.8" fill="#567184"/>
+<circle cx="988" cy="130" r="3.8" fill="#567184"/>
+<circle cx="999" cy="151" r="3.8" fill="#567184"/>
+<circle cx="1010" cy="144" r="3.8" fill="#567184"/>
+<circle cx="1021" cy="137" r="3.8" fill="#567184"/>
+<circle cx="1032" cy="158" r="3.8" fill="#567184"/>
+<circle cx="1043" cy="165" r="3.8" fill="#567184"/>
+<circle cx="1054" cy="186" r="3.8" fill="#567184"/>
+<circle cx="1065" cy="193" r="3.8" fill="#567184"/>
+<text x="1010" y="217" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">34BA7896521</text>
+<rect x="33" y="239" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="43" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">07</text>
+<path d="M49,336 L159,336" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,301 L159,301" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,266 L159,266" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,336 L159,266" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="49" cy="322" r="3.8" fill="#567184"/>
+<circle cx="60" cy="315" r="3.8" fill="#567184"/>
+<circle cx="71" cy="266" r="3.8" fill="#567184"/>
+<circle cx="82" cy="273" r="3.8" fill="#567184"/>
+<circle cx="93" cy="280" r="3.8" fill="#567184"/>
+<circle cx="104" cy="287" r="3.8" fill="#567184"/>
+<circle cx="115" cy="308" r="3.8" fill="#567184"/>
+<circle cx="126" cy="329" r="3.8" fill="#567184"/>
+<circle cx="137" cy="336" r="3.8" fill="#567184"/>
+<circle cx="148" cy="301" r="3.8" fill="#567184"/>
+<circle cx="159" cy="294" r="3.8" fill="#567184"/>
+<text x="104" y="360" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">34BA9852167</text>
+<rect x="184" y="239" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="194" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">08</text>
+<path d="M200,336 L310,336" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,301 L310,301" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,266 L310,266" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,336 L310,266" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="200" cy="322" r="3.8" fill="#567184"/>
+<circle cx="211" cy="315" r="3.8" fill="#567184"/>
+<circle cx="222" cy="266" r="3.8" fill="#567184"/>
+<circle cx="233" cy="273" r="3.8" fill="#567184"/>
+<circle cx="244" cy="280" r="3.8" fill="#567184"/>
+<circle cx="255" cy="287" r="3.8" fill="#567184"/>
+<circle cx="266" cy="308" r="3.8" fill="#567184"/>
+<circle cx="277" cy="301" r="3.8" fill="#567184"/>
+<circle cx="288" cy="294" r="3.8" fill="#567184"/>
+<circle cx="299" cy="329" r="3.8" fill="#567184"/>
+<circle cx="310" cy="336" r="3.8" fill="#567184"/>
+<text x="255" y="360" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">34BA9856721</text>
+<rect x="335" y="239" width="143" height="133" rx="7" fill="#e0f3ee"/>
+<text x="345" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#006c60">09</text>
+<text x="467" y="260" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#006c60">Case A</text>
+<path d="M351,336 L461,336" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,301 L461,301" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,266 L461,266" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,336 L461,266" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="351" cy="308" r="3.8" fill="#006c60"/>
+<circle cx="362" cy="301" r="3.8" fill="#006c60"/>
+<circle cx="373" cy="294" r="3.8" fill="#006c60"/>
+<circle cx="384" cy="287" r="3.8" fill="#006c60"/>
+<circle cx="395" cy="280" r="3.8" fill="#006c60"/>
+<circle cx="406" cy="273" r="3.8" fill="#006c60"/>
+<circle cx="417" cy="266" r="3.8" fill="#006c60"/>
+<circle cx="428" cy="315" r="3.8" fill="#006c60"/>
+<circle cx="439" cy="336" r="3.8" fill="#006c60"/>
+<circle cx="450" cy="329" r="3.8" fill="#006c60"/>
+<circle cx="461" cy="322" r="3.8" fill="#006c60"/>
+<text x="406" y="360" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#006c60">56789AB4123</text>
+<rect x="486" y="239" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="496" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">10</text>
+<path d="M502,336 L612,336" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,301 L612,301" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,266 L612,266" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,336 L612,266" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="502" cy="308" r="3.8" fill="#567184"/>
+<circle cx="513" cy="301" r="3.8" fill="#567184"/>
+<circle cx="524" cy="294" r="3.8" fill="#567184"/>
+<circle cx="535" cy="287" r="3.8" fill="#567184"/>
+<circle cx="546" cy="280" r="3.8" fill="#567184"/>
+<circle cx="557" cy="273" r="3.8" fill="#567184"/>
+<circle cx="568" cy="266" r="3.8" fill="#567184"/>
+<circle cx="579" cy="315" r="3.8" fill="#567184"/>
+<circle cx="590" cy="322" r="3.8" fill="#567184"/>
+<circle cx="601" cy="329" r="3.8" fill="#567184"/>
+<circle cx="612" cy="336" r="3.8" fill="#567184"/>
+<text x="557" y="360" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">56789AB4321</text>
+<rect x="637" y="239" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="647" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">11</text>
+<path d="M653,336 L763,336" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,301 L763,301" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,266 L763,266" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,336 L763,266" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="653" cy="308" r="3.8" fill="#567184"/>
+<circle cx="664" cy="301" r="3.8" fill="#567184"/>
+<circle cx="675" cy="294" r="3.8" fill="#567184"/>
+<circle cx="686" cy="287" r="3.8" fill="#567184"/>
+<circle cx="697" cy="266" r="3.8" fill="#567184"/>
+<circle cx="708" cy="273" r="3.8" fill="#567184"/>
+<circle cx="719" cy="280" r="3.8" fill="#567184"/>
+<circle cx="730" cy="315" r="3.8" fill="#567184"/>
+<circle cx="741" cy="336" r="3.8" fill="#567184"/>
+<circle cx="752" cy="329" r="3.8" fill="#567184"/>
+<circle cx="763" cy="322" r="3.8" fill="#567184"/>
+<text x="708" y="360" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">5678BA94123</text>
+<rect x="788" y="239" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="798" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">12</text>
+<path d="M804,336 L914,336" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,301 L914,301" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,266 L914,266" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,336 L914,266" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="804" cy="308" r="3.8" fill="#567184"/>
+<circle cx="815" cy="301" r="3.8" fill="#567184"/>
+<circle cx="826" cy="294" r="3.8" fill="#567184"/>
+<circle cx="837" cy="287" r="3.8" fill="#567184"/>
+<circle cx="848" cy="266" r="3.8" fill="#567184"/>
+<circle cx="859" cy="273" r="3.8" fill="#567184"/>
+<circle cx="870" cy="280" r="3.8" fill="#567184"/>
+<circle cx="881" cy="315" r="3.8" fill="#567184"/>
+<circle cx="892" cy="322" r="3.8" fill="#567184"/>
+<circle cx="903" cy="329" r="3.8" fill="#567184"/>
+<circle cx="914" cy="336" r="3.8" fill="#567184"/>
+<text x="859" y="360" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">5678BA94321</text>
+<rect x="939" y="239" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="949" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">13</text>
+<path d="M955,336 L1065,336" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,301 L1065,301" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,266 L1065,266" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,336 L1065,266" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="955" cy="308" r="3.8" fill="#567184"/>
+<circle cx="966" cy="301" r="3.8" fill="#567184"/>
+<circle cx="977" cy="280" r="3.8" fill="#567184"/>
+<circle cx="988" cy="287" r="3.8" fill="#567184"/>
+<circle cx="999" cy="294" r="3.8" fill="#567184"/>
+<circle cx="1010" cy="273" r="3.8" fill="#567184"/>
+<circle cx="1021" cy="266" r="3.8" fill="#567184"/>
+<circle cx="1032" cy="315" r="3.8" fill="#567184"/>
+<circle cx="1043" cy="336" r="3.8" fill="#567184"/>
+<circle cx="1054" cy="329" r="3.8" fill="#567184"/>
+<circle cx="1065" cy="322" r="3.8" fill="#567184"/>
+<text x="1010" y="360" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">56987AB4123</text>
+<rect x="33" y="382" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="43" y="403" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">14</text>
+<path d="M49,479 L159,479" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,444 L159,444" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,409 L159,409" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M49,479 L159,409" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="49" cy="451" r="3.8" fill="#567184"/>
+<circle cx="60" cy="444" r="3.8" fill="#567184"/>
+<circle cx="71" cy="423" r="3.8" fill="#567184"/>
+<circle cx="82" cy="430" r="3.8" fill="#567184"/>
+<circle cx="93" cy="437" r="3.8" fill="#567184"/>
+<circle cx="104" cy="416" r="3.8" fill="#567184"/>
+<circle cx="115" cy="409" r="3.8" fill="#567184"/>
+<circle cx="126" cy="458" r="3.8" fill="#567184"/>
+<circle cx="137" cy="465" r="3.8" fill="#567184"/>
+<circle cx="148" cy="472" r="3.8" fill="#567184"/>
+<circle cx="159" cy="479" r="3.8" fill="#567184"/>
+<text x="104" y="503" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">56987AB4321</text>
+<rect x="184" y="382" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="194" y="403" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">15</text>
+<path d="M200,479 L310,479" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,444 L310,444" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,409 L310,409" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M200,479 L310,409" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="200" cy="451" r="3.8" fill="#567184"/>
+<circle cx="211" cy="444" r="3.8" fill="#567184"/>
+<circle cx="222" cy="409" r="3.8" fill="#567184"/>
+<circle cx="233" cy="416" r="3.8" fill="#567184"/>
+<circle cx="244" cy="437" r="3.8" fill="#567184"/>
+<circle cx="255" cy="430" r="3.8" fill="#567184"/>
+<circle cx="266" cy="423" r="3.8" fill="#567184"/>
+<circle cx="277" cy="458" r="3.8" fill="#567184"/>
+<circle cx="288" cy="479" r="3.8" fill="#567184"/>
+<circle cx="299" cy="472" r="3.8" fill="#567184"/>
+<circle cx="310" cy="465" r="3.8" fill="#567184"/>
+<text x="255" y="503" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">56BA7894123</text>
+<rect x="335" y="382" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="345" y="403" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">16</text>
+<path d="M351,479 L461,479" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,444 L461,444" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,409 L461,409" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M351,479 L461,409" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="351" cy="451" r="3.8" fill="#567184"/>
+<circle cx="362" cy="444" r="3.8" fill="#567184"/>
+<circle cx="373" cy="409" r="3.8" fill="#567184"/>
+<circle cx="384" cy="416" r="3.8" fill="#567184"/>
+<circle cx="395" cy="437" r="3.8" fill="#567184"/>
+<circle cx="406" cy="430" r="3.8" fill="#567184"/>
+<circle cx="417" cy="423" r="3.8" fill="#567184"/>
+<circle cx="428" cy="458" r="3.8" fill="#567184"/>
+<circle cx="439" cy="465" r="3.8" fill="#567184"/>
+<circle cx="450" cy="472" r="3.8" fill="#567184"/>
+<circle cx="461" cy="479" r="3.8" fill="#567184"/>
+<text x="406" y="503" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">56BA7894321</text>
+<rect x="486" y="382" width="143" height="133" rx="7" fill="#e0f3ee"/>
+<text x="496" y="403" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#006c60">17</text>
+<text x="618" y="403" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#006c60">Case B</text>
+<path d="M502,479 L612,479" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,444 L612,444" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,409 L612,409" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M502,479 L612,409" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="502" cy="437" r="3.8" fill="#006c60"/>
+<circle cx="513" cy="444" r="3.8" fill="#006c60"/>
+<circle cx="524" cy="451" r="3.8" fill="#006c60"/>
+<circle cx="535" cy="430" r="3.8" fill="#006c60"/>
+<circle cx="546" cy="409" r="3.8" fill="#006c60"/>
+<circle cx="557" cy="416" r="3.8" fill="#006c60"/>
+<circle cx="568" cy="423" r="3.8" fill="#006c60"/>
+<circle cx="579" cy="458" r="3.8" fill="#006c60"/>
+<circle cx="590" cy="479" r="3.8" fill="#006c60"/>
+<circle cx="601" cy="472" r="3.8" fill="#006c60"/>
+<circle cx="612" cy="465" r="3.8" fill="#006c60"/>
+<text x="557" y="503" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#006c60">7658BA94123</text>
+<rect x="637" y="382" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="647" y="403" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">18</text>
+<path d="M653,479 L763,479" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,444 L763,444" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,409 L763,409" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M653,479 L763,409" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="653" cy="437" r="3.8" fill="#567184"/>
+<circle cx="664" cy="444" r="3.8" fill="#567184"/>
+<circle cx="675" cy="451" r="3.8" fill="#567184"/>
+<circle cx="686" cy="430" r="3.8" fill="#567184"/>
+<circle cx="697" cy="409" r="3.8" fill="#567184"/>
+<circle cx="708" cy="416" r="3.8" fill="#567184"/>
+<circle cx="719" cy="423" r="3.8" fill="#567184"/>
+<circle cx="730" cy="458" r="3.8" fill="#567184"/>
+<circle cx="741" cy="465" r="3.8" fill="#567184"/>
+<circle cx="752" cy="472" r="3.8" fill="#567184"/>
+<circle cx="763" cy="479" r="3.8" fill="#567184"/>
+<text x="708" y="503" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">7658BA94321</text>
+<rect x="788" y="382" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="798" y="403" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">19</text>
+<path d="M804,479 L914,479" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,444 L914,444" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,409 L914,409" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M804,479 L914,409" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="804" cy="423" r="3.8" fill="#567184"/>
+<circle cx="815" cy="416" r="3.8" fill="#567184"/>
+<circle cx="826" cy="409" r="3.8" fill="#567184"/>
+<circle cx="837" cy="430" r="3.8" fill="#567184"/>
+<circle cx="848" cy="465" r="3.8" fill="#567184"/>
+<circle cx="859" cy="458" r="3.8" fill="#567184"/>
+<circle cx="870" cy="451" r="3.8" fill="#567184"/>
+<circle cx="881" cy="444" r="3.8" fill="#567184"/>
+<circle cx="892" cy="437" r="3.8" fill="#567184"/>
+<circle cx="903" cy="472" r="3.8" fill="#567184"/>
+<circle cx="914" cy="479" r="3.8" fill="#567184"/>
+<text x="859" y="503" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">9AB83456721</text>
+<rect x="939" y="382" width="143" height="133" rx="7" fill="#f0f5f7"/>
+<text x="949" y="403" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#567184">20</text>
+<path d="M955,479 L1065,479" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,444 L1065,444" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,409 L1065,409" stroke="#cbdbdf" stroke-width="1"/>
+<path d="M955,479 L1065,409" stroke="#a4b9bf" stroke-width="1.4" stroke-dasharray="6 6"/>
+<circle cx="955" cy="409" r="3.8" fill="#567184"/>
+<circle cx="966" cy="416" r="3.8" fill="#567184"/>
+<circle cx="977" cy="451" r="3.8" fill="#567184"/>
+<circle cx="988" cy="444" r="3.8" fill="#567184"/>
+<circle cx="999" cy="437" r="3.8" fill="#567184"/>
+<circle cx="1010" cy="430" r="3.8" fill="#567184"/>
+<circle cx="1021" cy="423" r="3.8" fill="#567184"/>
+<circle cx="1032" cy="458" r="3.8" fill="#567184"/>
+<circle cx="1043" cy="465" r="3.8" fill="#567184"/>
+<circle cx="1054" cy="472" r="3.8" fill="#567184"/>
+<circle cx="1065" cy="479" r="3.8" fill="#567184"/>
+<text x="1010" y="503" text-anchor="middle" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#567184">BA567894321</text>
+<text x="38" y="557" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486276">A = 10 and B = 11 inside each word. The dashed line marks unchanged ranks.</text>
+</svg>

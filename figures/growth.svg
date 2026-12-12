@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480" role="img" aria-labelledby="title description">
+<title id="title">If H has eleven fixed points</title>
+<desc id="description">The lower bound grows by a factor of eleven with each iteration. The vertical scale is logarithmic.</desc>
+<rect width="1120" height="480" fill="#ffffff"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#142f41">If H has eleven fixed points</text>
+<text x="38" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">The lower bound grows by a factor of eleven with each iteration. The vertical scale is logarithmic.</text>
+<path d="M125,406.0 L1082,406.0" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="114" y="412.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">1</text>
+<path d="M125,360.0 L1082,360.0" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="114" y="366.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">10</text>
+<path d="M125,314.0 L1082,314.0" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="114" y="320.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">100</text>
+<path d="M125,268.0 L1082,268.0" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="114" y="274.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">1,000</text>
+<path d="M125,222.0 L1082,222.0" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="114" y="228.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">10,000</text>
+<path d="M125,176.0 L1082,176.0" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="114" y="182.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">100,000</text>
+<path d="M125,130.0 L1082,130.0" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="114" y="136.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486276">1,000,000</text>
+<circle cx="145" cy="358.1" r="9" fill="#ffffff"/>
+<circle cx="145" cy="358.1" r="6" fill="#006c60"/>
+<text x="145" y="341.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">11</text>
+<text x="145" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">1</text>
+<path d="M145,358.1 L316,310.19" stroke="#006c60" stroke-width="4"/>
+<circle cx="316" cy="310.19" r="9" fill="#ffffff"/>
+<circle cx="316" cy="310.19" r="6" fill="#006c60"/>
+<text x="316" y="293.19" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">121</text>
+<text x="316" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">2</text>
+<path d="M316,310.19 L487,262.29" stroke="#006c60" stroke-width="4"/>
+<circle cx="487" cy="262.29" r="9" fill="#ffffff"/>
+<circle cx="487" cy="262.29" r="6" fill="#006c60"/>
+<text x="487" y="245.29000000000002" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">1,331</text>
+<text x="487" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">3</text>
+<path d="M487,262.29 L658,214.38" stroke="#006c60" stroke-width="4"/>
+<circle cx="658" cy="214.38" r="9" fill="#ffffff"/>
+<circle cx="658" cy="214.38" r="6" fill="#006c60"/>
+<text x="658" y="197.38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">14,641</text>
+<text x="658" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">4</text>
+<path d="M658,214.38 L829,166.48" stroke="#006c60" stroke-width="4"/>
+<circle cx="829" cy="166.48" r="9" fill="#ffffff"/>
+<circle cx="829" cy="166.48" r="6" fill="#006c60"/>
+<text x="829" y="149.48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">161,051</text>
+<text x="829" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">5</text>
+<path d="M829,166.48 L1000,118.58" stroke="#006c60" stroke-width="4"/>
+<circle cx="1000" cy="118.58" r="9" fill="#ffffff"/>
+<circle cx="1000" cy="118.58" r="6" fill="#006c60"/>
+<text x="1000" y="101.58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006c60">1,771,561</text>
+<text x="1000" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">6</text>
+<text x="565" y="465" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">Number of iterations of H</text>
+</svg>

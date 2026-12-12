@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="455" viewBox="0 0 1120 455" role="img" aria-labelledby="title description">
+<title id="title">Allowed transitions in cases A and B</title>
+<desc id="description">Read across a row. A coloured cell permits the indicated move between regions. Pale cells are excluded.</desc>
+<rect width="1120" height="455" fill="#ffffff"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#142f41">Allowed transitions in cases A and B</text>
+<text x="38" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">Read across a row. A coloured cell permits the indicated move between regions. Pale cells are excluded.</text>
+<text x="275" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#006c60">First map  f</text>
+<text x="153" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">0</text>
+<text x="104" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">0</text>
+<rect x="125" y="155" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="153" cy="174.5" r="4" fill="#ffffff"/>
+<rect x="186" y="155" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="214" cy="174.5" r="4" fill="#ffffff"/>
+<rect x="247" y="155" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="275" cy="174.5" r="4" fill="#ffffff"/>
+<rect x="308" y="155" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="369" y="155" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<text x="214" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">1</text>
+<text x="104" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">1</text>
+<rect x="125" y="199" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="186" y="199" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="247" y="199" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="275" cy="218.5" r="4" fill="#ffffff"/>
+<rect x="308" y="199" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="369" y="199" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<text x="275" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">2</text>
+<text x="104" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">2</text>
+<rect x="125" y="243" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="186" y="243" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="247" y="243" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="275" cy="262.5" r="4" fill="#ffffff"/>
+<rect x="308" y="243" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="336" cy="262.5" r="4" fill="#ffffff"/>
+<rect x="369" y="243" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="397" cy="262.5" r="4" fill="#ffffff"/>
+<text x="336" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">3</text>
+<text x="104" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">3</text>
+<rect x="125" y="287" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="153" cy="306.5" r="4" fill="#ffffff"/>
+<rect x="186" y="287" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="214" cy="306.5" r="4" fill="#ffffff"/>
+<rect x="247" y="287" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="308" y="287" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="369" y="287" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<text x="397" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">4</text>
+<text x="104" y="358" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">4</text>
+<rect x="125" y="331" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="186" y="331" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="214" cy="350.5" r="4" fill="#ffffff"/>
+<rect x="247" y="331" width="56" height="39" rx="4" fill="#006c60"/>
+<circle cx="275" cy="350.5" r="4" fill="#ffffff"/>
+<rect x="308" y="331" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="369" y="331" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<text x="63" y="144" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#486276">From</text>
+<text x="444" y="144" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#486276">To</text>
+<text x="827" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#28599b">Second map  g</text>
+<text x="705" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">0</text>
+<text x="656" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">0</text>
+<rect x="677" y="155" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="738" y="155" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="799" y="155" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="827" cy="174.5" r="4" fill="#ffffff"/>
+<rect x="860" y="155" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="888" cy="174.5" r="4" fill="#ffffff"/>
+<rect x="921" y="155" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<text x="766" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">1</text>
+<text x="656" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">1</text>
+<rect x="677" y="199" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="738" y="199" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="799" y="199" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="860" y="199" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="888" cy="218.5" r="4" fill="#ffffff"/>
+<rect x="921" y="199" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="949" cy="218.5" r="4" fill="#ffffff"/>
+<text x="827" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">2</text>
+<text x="656" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">2</text>
+<rect x="677" y="243" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="705" cy="262.5" r="4" fill="#ffffff"/>
+<rect x="738" y="243" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="766" cy="262.5" r="4" fill="#ffffff"/>
+<rect x="799" y="243" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="827" cy="262.5" r="4" fill="#ffffff"/>
+<rect x="860" y="243" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="921" y="243" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<text x="888" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">3</text>
+<text x="656" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">3</text>
+<rect x="677" y="287" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="738" y="287" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="799" y="287" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="827" cy="306.5" r="4" fill="#ffffff"/>
+<rect x="860" y="287" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="921" y="287" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<text x="949" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">4</text>
+<text x="656" y="358" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">4</text>
+<rect x="677" y="331" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="738" y="331" width="56" height="39" rx="4" fill="#f0f4f6"/>
+<rect x="799" y="331" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="827" cy="350.5" r="4" fill="#ffffff"/>
+<rect x="860" y="331" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="888" cy="350.5" r="4" fill="#ffffff"/>
+<rect x="921" y="331" width="56" height="39" rx="4" fill="#28599b"/>
+<circle cx="949" cy="350.5" r="4" fill="#ffffff"/>
+<text x="615" y="144" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#486276">From</text>
+<text x="996" y="144" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#486276">To</text>
+<path d="M560,101 L560,380" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="560" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#142f41">The five regions run from left to right, separated by fixed points 1, 4, 8 and 11.</text>
+</svg>

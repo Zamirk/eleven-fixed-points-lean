@@ -1,0 +1,73 @@
+name: Lean verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      MATHLIB_NO_CACHE_ON_UPDATE: "1"
+      LEAN_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Elan and use the pinned Lean toolchain
+        run: |
+          curl -fsSL --retry 4 https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o "$RUNNER_TEMP/elan.tar.gz"
+          echo "797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  $RUNNER_TEMP/elan.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/elan.tar.gz" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/elan-init" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lean" --version
+      - name: Fetch pinned Mathlib and the required cache
+        run: |
+          lake update
+          lake exe cache get $(sed -n 's/^import \(Mathlib.*\)/\1/p' Proofs/*.lean | sort -u)
+      - name: Build, check theorem axioms and replay the kernel
+        run: |
+          grep -Fx '#print axioms ElevenCrossing.baxter' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.five' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.nine' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.eleven' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.twelve' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.exclude6' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.exclude8' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.exclude10' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.exclude18' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.bridge2' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.bridge9' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.bridge17' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.TransientBounds.infinite' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.TransientBounds.exact_cycle' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.ZoneBounds.gain' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.potential_infinite' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.ZoneBounds.abundant' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Horseshoe.count' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.classify11' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.size_gap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.eleven_classification' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.five_branches' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.FiveFold.count' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.iterate_bound' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.finite_iterate_rigidity' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.period_alternative' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.square_bound' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.exterior_cycle' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.endpoint_bound' Audit.lean
+          lake env bash verify.sh
+      - name: Reproduce the enumeration and diagrams
+        run: |
+          python3 graphs.py
+          git diff --exit-code -- figures/
+          sha256sum --check SHA256SUMS

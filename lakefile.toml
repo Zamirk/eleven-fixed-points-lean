@@ -1,0 +1,148 @@
+name = "elevenfixedpoints"
+version = "0.1.0"
+defaultTargets = ["MainResult"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Base"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Problem"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Reduction"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Baxter"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Five"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Nine"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Words"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Bands"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Gaps"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Extrema"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Central"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "OuterBands"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Exclude68"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Exclude1018"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Mirror"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Shape"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Subdivision"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "ElevenFold"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "TransientBounds"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Turning"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Transient"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Itinerary"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Potential"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Zones"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "AllPeriods"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Eleven"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Twelve"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Orders"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Orbit02"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Orbit09"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Orbit11"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Orbit12"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Orbit17"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Classification"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "MainResult"
+srcDir = "Proofs"

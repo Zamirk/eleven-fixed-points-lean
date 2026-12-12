@@ -1,0 +1,31 @@
+import MainResult
+
+#print axioms ElevenCrossing.baxter
+#print axioms ElevenCrossing.five
+#print axioms ElevenCrossing.nine
+#print axioms ElevenCrossing.eleven
+#print axioms ElevenCrossing.twelve
+#print axioms ElevenCrossing.exclude6
+#print axioms ElevenCrossing.exclude8
+#print axioms ElevenCrossing.exclude10
+#print axioms ElevenCrossing.exclude18
+#print axioms ElevenCrossing.bridge2
+#print axioms ElevenCrossing.bridge9
+#print axioms ElevenCrossing.bridge17
+#print axioms ElevenCrossing.TransientBounds.infinite
+#print axioms ElevenCrossing.TransientBounds.exact_cycle
+#print axioms ElevenCrossing.ZoneBounds.gain
+#print axioms ElevenCrossing.potential_infinite
+#print axioms ElevenCrossing.ZoneBounds.abundant
+#print axioms ElevenCrossing.Horseshoe.count
+#print axioms ElevenCrossing.classify11
+#print axioms ElevenCrossing.size_gap
+#print axioms ElevenCrossing.eleven_classification
+#print axioms ElevenCrossing.five_branches
+#print axioms ElevenCrossing.FiveFold.count
+#print axioms ElevenCrossing.iterate_bound
+#print axioms ElevenCrossing.finite_iterate_rigidity
+#print axioms ElevenCrossing.period_alternative
+#print axioms ElevenCrossing.square_bound
+#print axioms ElevenCrossing.exterior_cycle
+#print axioms ElevenCrossing.endpoint_bound

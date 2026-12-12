@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="376" viewBox="0 0 1120 376" role="img" aria-labelledby="title description">
+<title id="title">Case C forces eleven covering intervals</title>
+<desc id="description">A schematic of the required inequalities. A connecting line does not assume that H is monotone.</desc>
+<rect width="1120" height="376" fill="#ffffff"/>
+<text x="38" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#142f41">Case C forces eleven covering intervals</text>
+<text x="38" y="73" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486276">A schematic of the required inequalities. A connecting line does not assume that H is monotone.</text>
+<path d="M95,141 L1050,141" stroke="#cbdbdf" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="77" y="147" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#486276">b</text>
+<path d="M95,261 L1050,261" stroke="#cbdbdf" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="77" y="267" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#486276">a</text>
+<path d="M112,118 L195,284" stroke="#006c60" stroke-width="3.6"/>
+<text x="153.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">1</text>
+<path d="M195,284 L278,118" stroke="#28599b" stroke-width="3.6"/>
+<text x="236.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">2</text>
+<path d="M278,118 L361,284" stroke="#006c60" stroke-width="3.6"/>
+<text x="319.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">3</text>
+<path d="M361,284 L444,118" stroke="#28599b" stroke-width="3.6"/>
+<text x="402.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">4</text>
+<path d="M444,118 L527,284" stroke="#006c60" stroke-width="3.6"/>
+<text x="485.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">5</text>
+<path d="M527,284 L610,118" stroke="#28599b" stroke-width="3.6"/>
+<text x="568.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">6</text>
+<path d="M610,118 L693,284" stroke="#006c60" stroke-width="3.6"/>
+<text x="651.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">7</text>
+<path d="M693,284 L776,118" stroke="#28599b" stroke-width="3.6"/>
+<text x="734.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">8</text>
+<path d="M776,118 L859,284" stroke="#006c60" stroke-width="3.6"/>
+<text x="817.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">9</text>
+<path d="M859,284 L942,118" stroke="#28599b" stroke-width="3.6"/>
+<text x="900.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">10</text>
+<path d="M942,118 L1025,284" stroke="#006c60" stroke-width="3.6"/>
+<text x="983.5" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f41">11</text>
+<circle cx="112" cy="118" r="6" fill="#142f41"/>
+<path d="M112,304 L112,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="195" cy="284" r="6" fill="#142f41"/>
+<path d="M195,304 L195,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="278" cy="118" r="6" fill="#142f41"/>
+<path d="M278,304 L278,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="361" cy="284" r="6" fill="#142f41"/>
+<path d="M361,304 L361,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="444" cy="118" r="6" fill="#142f41"/>
+<path d="M444,304 L444,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="527" cy="284" r="6" fill="#142f41"/>
+<path d="M527,304 L527,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="610" cy="118" r="6" fill="#142f41"/>
+<path d="M610,304 L610,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="693" cy="284" r="6" fill="#142f41"/>
+<path d="M693,304 L693,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="776" cy="118" r="6" fill="#142f41"/>
+<path d="M776,304 L776,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="859" cy="284" r="6" fill="#142f41"/>
+<path d="M859,304 L859,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="942" cy="118" r="6" fill="#142f41"/>
+<path d="M942,304 L942,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<circle cx="1025" cy="284" r="6" fill="#142f41"/>
+<path d="M1025,304 L1025,326" stroke="#cbdbdf" stroke-width="1.5"/>
+<text x="112" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">a</text>
+<text x="1025" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#486276">b</text>
+<text x="560" y="353" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486276">Each interval maps across the whole of [a, b].</text>
+</svg>

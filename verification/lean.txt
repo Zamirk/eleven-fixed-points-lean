@@ -1,0 +1,66 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ElevenCrossing.baxter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.exclude6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.exclude8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.exclude10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.exclude18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.bridge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.bridge9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.bridge17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.TransientBounds.infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.TransientBounds.exact_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.ZoneBounds.gain' depends on axioms: [propext]
+'ElevenCrossing.potential_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.ZoneBounds.abundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Horseshoe.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.classify11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.size_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.eleven_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.five_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.FiveFold.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.iterate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.finite_iterate_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.period_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.exterior_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.endpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Base
+replaying Problem
+replaying Reduction
+replaying Baxter
+replaying Five
+replaying Nine
+replaying Words
+replaying Bands
+replaying Gaps
+replaying Extrema
+replaying Central
+replaying OuterBands
+replaying Exclude68
+replaying Exclude1018
+replaying Mirror
+replaying Shape
+replaying Subdivision
+replaying ElevenFold
+replaying TransientBounds
+replaying Turning
+replaying Transient
+replaying Itinerary
+replaying Potential
+replaying Zones
+replaying AllPeriods
+replaying Eleven
+replaying Twelve
+replaying Orders
+replaying Orbit02
+replaying Orbit09
+replaying Orbit11
+replaying Orbit12
+replaying Orbit17
+replaying Classification
+replaying MainResult
+Kernel replay completed.

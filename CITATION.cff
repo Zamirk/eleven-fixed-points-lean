@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the conditional results and credit the earlier work in ATTRIBUTION.md."
+type: software
+title: "Eleven fixed points and their iterates"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/eleven-fixed-points-lean"
+abstract: "A Lean proof that commuting continuous interval maps without a common fixed point whose composition has exactly eleven fixed points force at least 11^n fixed points of the nth iterate. Existence at eleven remains open in this work. Developed with OpenAI Codex."
+license: Apache-2.0
