@@ -37,6 +37,28 @@ Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c
 'ElevenCrossing.component_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.Reciprocal.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ElevenCrossing.Reciprocal.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.row2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.row9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.row17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.Repeat.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.Repeat.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.OuterFour.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.Repeat.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.extraFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenCrossing.Joint.injective_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying Base
 replaying Problem
 replaying Reduction
@@ -76,4 +98,11 @@ replaying Orbit17
 replaying Classification
 replaying MainResult
 replaying Reciprocal
+replaying Joint
+replaying Joint2
+replaying Joint9
+replaying Joint17
+replaying JointCases
+replaying JointCount
+replaying JointConsequences
 Kernel replay completed.

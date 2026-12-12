@@ -74,9 +74,32 @@ jobs:
           grep -Fx '#print axioms ElevenCrossing.component_alternative' Audit.lean
           grep -Fx '#print axioms ElevenCrossing.Reciprocal.bound' Audit.lean
           grep -Fx '#print axioms ElevenCrossing.Reciprocal.witnesses' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.upper' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.lower' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.joint' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.row2' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.row9' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.row17' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.Repeat.swap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.Repeat.reverse' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.OuterFour.swap' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.third' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.patterns' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.Repeat.off' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.four' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.two' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.stable' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.repeated' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.extra' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.extraFour' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.thirteen' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.decomposition' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.fifteen' Audit.lean
+          grep -Fx '#print axioms ElevenCrossing.Joint.injective_bound' Audit.lean
           lake env bash verify.sh
       - name: Reproduce the enumeration and diagrams
         run: |
           python3 graphs.py
+          python3 joint_diagram.py
           git diff --exit-code -- figures/
           sha256sum --check SHA256SUMS

@@ -1,5 +1,6 @@
 import MainResult
 import Reciprocal
+import JointConsequences
 
 #print axioms ElevenCrossing.baxter
 #print axioms ElevenCrossing.five
@@ -39,3 +40,25 @@ import Reciprocal
 #print axioms ElevenCrossing.component_alternative
 #print axioms ElevenCrossing.Reciprocal.bound
 #print axioms ElevenCrossing.Reciprocal.witnesses
+#print axioms ElevenCrossing.Joint.upper
+#print axioms ElevenCrossing.Joint.lower
+#print axioms ElevenCrossing.Joint.joint
+#print axioms ElevenCrossing.Joint.row2
+#print axioms ElevenCrossing.Joint.row9
+#print axioms ElevenCrossing.Joint.row17
+#print axioms ElevenCrossing.Joint.Repeat.swap
+#print axioms ElevenCrossing.Joint.Repeat.reverse
+#print axioms ElevenCrossing.Joint.OuterFour.swap
+#print axioms ElevenCrossing.Joint.third
+#print axioms ElevenCrossing.Joint.patterns
+#print axioms ElevenCrossing.Joint.Repeat.off
+#print axioms ElevenCrossing.Joint.four
+#print axioms ElevenCrossing.Joint.two
+#print axioms ElevenCrossing.Joint.stable
+#print axioms ElevenCrossing.Joint.repeated
+#print axioms ElevenCrossing.Joint.extra
+#print axioms ElevenCrossing.Joint.extraFour
+#print axioms ElevenCrossing.Joint.thirteen
+#print axioms ElevenCrossing.Joint.decomposition
+#print axioms ElevenCrossing.Joint.fifteen
+#print axioms ElevenCrossing.Joint.injective_bound

@@ -4,7 +4,7 @@
 
 Let $f$ and $g$ be commuting continuous maps of the closed unit interval into itself, with no common fixed point. Write $H=f\circ g$. **If $H$ has exactly 11 fixed points, then at least 133 points return after two steps and 1,529 after three.**
 
-[Research note · PDF](Eleven-fixed-points-and-their-iterates.pdf) · [Main theorems](Proofs/MainResult.lean) · [Proof guide](Proof.md) · [Earlier work](ATTRIBUTION.md) · [Lean audit](verification/lean.txt)
+[Research note · PDF](Eleven-fixed-points-and-their-iterates.pdf) · [Simultaneous preimages · PDF](Simultaneous-preimages.pdf) · [Growth theorem](Proofs/MainResult.lean) · [Proof guide](Proof.md) · [Earlier work](ATTRIBUTION.md) · [Lean audit](verification/lean.txt)
 
 ## The question
 
@@ -50,6 +50,18 @@ Suppose there are intervals $X,Y\subseteq[0,1]$ such that $f$ crosses $Y$ three 
 
 The [rank argument](Proof.md#three-crossings-in-each-direction) explains why the nine visible witnesses force at least thirteen points in total. This gives a test for rejecting candidate constructions at eleven. Whether every candidate must have such a pair of intervals is open here.
 
+## Thirteen inputs where both outputs are fixed
+
+Write $X$ for the fixed set of $H$. There are [at least thirteen distinct inputs](Proofs/JointCount.lean#L92) $t$ with $f(t)\in X$ and $g(t)\in X$. This holds without the crossing hypothesis above.
+
+**What if exactly eleven points are fixed?** At least two other inputs must repeat the pair of outputs of a fixed point. One lies on each side of the sixth fixed point. Each extra input lands on a fixed point after one application of $H$ and stays there.
+
+![In case A two extra inputs repeat rank 6. In B two inputs repeat ranks 2 and 10. C requires four such inputs.](figures/joint.svg)
+
+For example, the two orange boxes in row A give two inputs with the same two outputs as the sixth fixed point. These inputs are **outside** the fixed set. If any later iterate has only finitely many fixed points, only C can occur at eleven. The four extra inputs then raise the count to [at least fifteen](Proofs/JointConsequences.lean#L34).
+
+[Two-page supplement](Simultaneous-preimages.pdf) · [Proof and interval table](Proof.md#simultaneous-preimages) · [Consequence for injective pairs](Proofs/JointConsequences.lean#L62)
+
 ## Reproduce the checks
 
 Install the toolchain manager [Elan](https://github.com/leanprover/elan). In the repository root run
@@ -59,11 +71,12 @@ lake update
 lake exe cache get $(sed -n 's/^import \(Mathlib.*\)/\1/p' Proofs/*.lean | sort -u)
 lake env bash verify.sh
 python3 graphs.py
+python3 joint_diagram.py
 ```
 
-Lean 4.33.1 and the Mathlib revision are pinned. The [verification script](verify.sh) builds 39 modules in a clean directory, checks the axioms of 38 named declarations and runs `leanchecker` on each module. [GitHub Actions](.github/workflows/verify.yml) repeats the checks and verifies the committed figures and checksums.
+Lean 4.33.1 and the Mathlib revision are pinned. The [verification script](verify.sh) builds 46 modules in a clean directory, checks the axioms of 60 named declarations and runs `leanchecker` on each module. [GitHub Actions](.github/workflows/verify.yml) repeats the checks and verifies the committed figures and checksums.
 
-[The independent Python enumeration](graphs.py) reproduces the [66 words](figures/words.csv) and [60 local transitions](figures/transitions.csv). It checks all 32 combinations of starting directions and rank orders in the crossing argument. It also cross-checks the recurrence against closed walks among twelve intervals for the first twelve iterates. Lean checks the bounds independently of Python.
+The [Python enumeration](graphs.py) reproduces the [66 words](figures/words.csv) and [60 local transitions](figures/transitions.csv). It checks all 32 combinations of starting directions and rank orders in the crossing argument. It also cross-checks the recurrence against closed walks among twelve intervals for the first twelve iterates. The [second script](joint_diagram.py) prints the eight rows of the interval table and checks the endpoint signs. Lean checks the bounds independently of Python.
 
 ## Authorship and scope
 

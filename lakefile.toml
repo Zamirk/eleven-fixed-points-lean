@@ -1,6 +1,6 @@
 name = "elevenfixedpoints"
 version = "0.1.0"
-defaultTargets = ["MainResult", "Reciprocal"]
+defaultTargets = ["MainResult", "Reciprocal", "JointConsequences"]
 
 [[require]]
 name = "mathlib"
@@ -161,4 +161,32 @@ srcDir = "Proofs"
 
 [[lean_lib]]
 name = "Reciprocal"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Joint"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Joint2"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Joint9"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "Joint17"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "JointCases"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "JointCount"
+srcDir = "Proofs"
+
+[[lean_lib]]
+name = "JointConsequences"
 srcDir = "Proofs"
