@@ -7,5 +7,5 @@ authors:
     given-names: Samir
 date-released: 2026-12-12
 repository-code: "https://github.com/Zamirk/eleven-fixed-points-lean"
-abstract: "A Lean proof that commuting continuous interval maps without a common fixed point whose composition has exactly eleven fixed points force at least 133 fixed points of the second iterate and 1529 of the third. A two-term recurrence bounds all positive iterates. In two of three cases, every later fixed set has infinitely many connected components. Existence at eleven remains open in this work. Developed with OpenAI Codex."
+abstract: "A Lean proof that commuting continuous interval maps without a common fixed point whose composition has exactly eleven fixed points force at least 133 fixed points of the second iterate and 1529 of the third. A two-term recurrence bounds all positive iterates. In two of three cases, every later fixed set has infinitely many connected components. If each map crosses the other interval three times on a pair of subintervals, the composition has at least thirteen fixed points. Existence at eleven remains open in this work. Developed with OpenAI Codex."
 license: Apache-2.0

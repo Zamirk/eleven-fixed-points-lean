@@ -96,6 +96,39 @@ $$
 
 Adding the two counts gives $11+0=11$ and $127+6=133$ for the first two iterates. Both follow the same recurrence because $a_{k+2}=61a_k+66b_k=11a_{k+1}+6a_k$.
 
+## Three crossings in each direction
+
+The [reciprocal crossing theorem](Proofs/Reciprocal.lean#L214-L265) gives a way to reject a proposed construction before computing the whole fixed set.
+
+Let $X=[X_0,X_3]$ and $Y=[Y_0,Y_3]$, with $X_0<X_1<X_2<X_3$ and $Y_0<Y_1<Y_2<Y_3$. A low value of $f$ is at most $Y_0$. A high value is at least $Y_3$. The four values $f(X_i)$ must alternate low and high, in either order. The same condition applies to $g(Y_i)$ relative to $X$. Neither interval has to be the whole domain. For example, the ordered values $0,1,0,1$ for $f$ and $1,0,1,0$ for $g$ give a special case with $X=Y=[0,1]$. The two interior positions for each map may differ.
+
+### Where nine witnesses can lie
+
+On each of the three pieces of $Y$, choose four ordered points at which $g$ attains the four $X_i$ in forward or reverse order. The intermediate value theorem allows these choices even if an endpoint value overshoots. At the four points, $H$ alternates from one side of $Y$ to the other. The displacement $H(t)-t$ has a zero in each of the three intervening intervals. A selected endpoint can be a zero only at $Y_0$ or $Y_3$. This prevents any overlap at the two internal cuts. See [the counting lemma](Proofs/Reciprocal.lean#L54-L99).
+
+If there were fewer than thirteen fixed points, the [size gap](Proofs/MainResult.lean#L27-L38) would give exactly eleven. Three witnesses occur before $Y_1$ and six after it. Six occur before $Y_2$ and three after it. This places the cuts as follows.
+
+$$Y_0\le x_3<Y_1<x_6<Y_2<x_9\le Y_3.$$
+
+Commutation gives the same inequalities for $X$ by exchanging the factors.
+
+### Two gaps suffice
+
+Let $F_i$ be the closed interval between $f(x_i)$ and $f(x_{i+1})$. For every $t\in F_i$, some $s\in[x_i,x_{i+1}]$ satisfies $f(s)=t$, so $g(t)=H(s)$. The displacement sign in each gap gives the two [restrictions](Proofs/Reciprocal.lean#L149-L162)
+
+$$t\in F_4\implies g(t)\ge x_4,\qquad t\in F_7\implies g(t)\le x_8.$$
+
+**One map starts high.** Exchange factors if necessary so that $g$ starts high. Then $g(Y_1)\le x_3$ and $g(Y_2)\ge x_9$. Each of the eight rows has either $[x_3,x_6]\subseteq F_4$ or $[x_6,x_9]\subseteq F_7$. The first contradicts the restriction at $Y_1$, the second at $Y_2$.
+
+**Both maps start low.** Now $g(Y_1)\ge x_9$ and $g(Y_2)\le x_3$. Each row, possibly after exchanging factors, satisfies one of two tests.
+
+1. If $[x_6,x_9]\subseteq F_4$, then $Y_2\in F_4$, a contradiction.
+2. Otherwise $[x_4,x_6]\subseteq F_7$ and $g(x_1)>x_3$. If $Y_0\le x_1$, continuity gives $s\in[Y_0,x_1)$ with $g(s)=X_0$. Then $H(s)=f(X_0)\le Y_0\le s$. This is impossible to the left of the first fixed point. Thus $Y_0>x_1$, forcing the first three witnesses in $Y$ to have ranks at least two, three and four. This puts $Y_1$ in $F_7$, a contradiction.
+
+For example, the representative of A sends ranks 7 and 8 to 11 and 4, while its inverse sends rank 1 to 9. This gives the second test immediately. Lean [checks the alternatives](Proofs/Reciprocal.lean#L202-L210) for all eight rows. The [Python check](graphs.py) searches all ten gaps in each of the 32 combinations of row and starting directions.
+
+The result gives thirteen distinct witnesses even if the whole fixed set is infinite. We have no proof that an arbitrary pair must exhibit the required crossings.
+
 ## Other consequences
 
 [Shape](Proofs/Shape.lean) and [Mirror](Proofs/Mirror.lean) give the exterior two-cycle in all three cases. [Twelve](Proofs/Twelve.lean) handles twelve fixed points by observing that the complement of eleven invariant crossings would be a singleton, fixed by both maps. The short [two-cycle argument](Proofs/Transient.lean) for A and B also illustrates the mechanism behind the general proof.

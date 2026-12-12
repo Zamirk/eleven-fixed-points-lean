@@ -25,12 +25,18 @@ The capital letters A, B and C in the guide label the three possibilities in Boy
 
 The nine-crossing argument here overlaps that earlier submission. It is included to make this development self-contained with respect to the registry. The contribution under study begins with the **consequences of equality**. The classification at eleven was previously reported by Boyce.
 
+## Three crossings in each direction
+
+[Reciprocal.lean](Proofs/Reciprocal.lean) uses the existing classification, displacement signs and subdivision lemmas in this repository. It allows two different intervals, either starting direction, and values beyond the target endpoints. The eight rank orders come from the three cases recorded by Boyce. The extra restriction on the two maps is a hypothesis. The argument does not resolve Norden’s existence question.
+
+[Proposal 273911](https://github.com/lefttosolve2/open-math-agents/pull/273911) requests a separate listing for that question. It contains no proof submission. Its proposal text is offered under CC BY-SA 4.0. The Lean project retains its Apache 2.0 license.
+
 ## Research and verification
 
 Samir Kahvedzic ([@Zamirk](https://github.com/Zamirk)) used OpenAI Codex for literature searches, proof exploration, formalisation, software, figures and exposition. Automated searches generated sequences of interval comparisons. The proofs use ordinary Lean terms and a kernel-checked finite enumeration. No solver output is trusted as an axiom.
 
 Searches on 12 December 2026 covered the original question, the linked literature, related work on commuting interval maps and the registry’s submissions for MO 200568. I found no earlier proof of the specific conditional growth bound in those sources. The search cannot establish historical priority. This material has not undergone independent human peer review.
 
-The [audit](Audit.lean) checks 36 declarations. The local finite transition inequality uses propositional extensionality alone. The recurrence uses propositional extensionality and quotient soundness. The other audited results use propositional extensionality, classical choice and quotient soundness. See the [complete build and replay record](verification/lean.txt).
+The [audit](Audit.lean) checks 38 declarations. The local finite transition inequality uses propositional extensionality alone. The recurrence uses propositional extensionality and quotient soundness. The other audited results use propositional extensionality, classical choice and quotient soundness. See the [complete build and replay record](verification/lean.txt).
 
 This repository contains no claim of an eleven-point example, a proof of impossibility or an award from Left To Solve.
